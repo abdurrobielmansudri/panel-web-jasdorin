@@ -1,0 +1,108 @@
+{
+    "variantOptions": {
+      "sizes": [
+        { "label": "Regular", "extraPrice": 0 },
+        { "label": "Large", "extraPrice": 3000 }
+      ],
+      "sugars": ["Normal Sugar", "Less Sugar", "No Sugar"],
+      "ices": ["Normal Ice", "Less Ice", "No Ice"]
+    },
+    "providers": [
+      {
+        "id": "kopi-kenangan",
+        "name": "Kopi Kenangan",
+        "initial": "KK",
+        "tagline": "Kopi susu gula aren, kopi klasik & minuman favorit",
+        "coverImage": "/images/brands/kopi-kenangan.jpg",
+        "status": "ok",
+        "statusLabel": "Ready Order",
+        "theme": { "from": "#dc2626", "to": "#991b1b", "ink": "#ffffff" },
+        "outlets": [
+          { "id": "bsd-ice", "name": "Outlet BSD - ICE" },
+          { "id": "alsut", "name": "Outlet Alam Sutera" },
+          { "id": "gading-serpong", "name": "Outlet Gading Serpong" }
+        ],
+        "menus": [
+          { "id": "kk-01", "name": "Kopi Kenangan Mantan", "category": "Kopi Susu Gula Aren", "price": 16500, "normalPrice": 22000, "available": true },
+          { "id": "kk-02", "name": "Black Aren", "category": "Kopi Susu Gula Aren", "price": 15000, "normalPrice": 20000, "available": true },
+          { "id": "kk-03", "name": "Kopi Kenangan Mantan + Boba", "category": "Kopi Susu Gula Aren", "price": 19500, "normalPrice": 26000, "available": true },
+          { "id": "kk-04", "name": "Kopi Kenangan Mantan + Grass Jelly", "category": "Kopi Susu Gula Aren", "price": 19000, "normalPrice": 25500, "available": true },
+          { "id": "kk-05", "name": "Kopi Sultan", "category": "Signature", "price": 21000, "normalPrice": 28000, "available": true },
+          { "id": "kk-06", "name": "Salted Caramel Latte", "category": "Kopi Susu", "price": 18500, "normalPrice": 24500, "available": true },
+          { "id": "kk-07", "name": "Caramel Macchiato", "category": "Kopi Susu", "price": 18500, "normalPrice": 24500, "available": true },
+          { "id": "kk-08", "name": "Caffe Latte", "category": "Kopi Susu", "price": 16000, "normalPrice": 21500, "available": true },
+          { "id": "kk-09", "name": "Cappuccino", "category": "Kopi Susu", "price": 16500, "normalPrice": 22000, "available": true },
+          { "id": "kk-10", "name": "Americano", "category": "Kopi Hitam", "price": 13500, "normalPrice": 18000, "available": true },
+          { "id": "kk-11", "name": "Thai Tea", "category": "Non-Kopi & Teh", "price": 14500, "normalPrice": 19500, "available": true },
+          { "id": "kk-12", "name": "Matcha Latte", "category": "Non-Kopi & Teh", "price": 17500, "normalPrice": 23000, "available": true },
+          { "id": "kk-13", "name": "Chocolate", "category": "Non-Kopi & Teh", "price": 16500, "normalPrice": 22000, "available": true },
+          { "id": "kk-14", "name": "Choco Rum Regal", "category": "Non-Kopi & Teh", "price": 18500, "normalPrice": 24500, "available": true },
+          { "id": "kk-15", "name": "Lemon Black Tea", "category": "Non-Kopi & Teh", "price": 14000, "normalPrice": 18500, "available": true }
+        ]
+      },
+      {
+        "id": "tomoro",
+        "name": "Tomoro",
+        "initial": "TM",
+        "tagline": "Oat latte, aren latte & seri kopi modern",
+        "coverImage": "/images/brands/tomoro.jpg",
+        "status": "ok",
+        "statusLabel": "Ready Order",
+        "theme": { "from": "#f7b53d", "to": "#e58a0b", "ink": "#2a1a00" },
+        "outlets": [
+          { "id": "tm-bsd", "name": "Outlet BSD" },
+          { "id": "tm-alsut", "name": "Outlet Alam Sutera" },
+          { "id": "tm-gading", "name": "Outlet Gading Serpong" }
+        ],
+        "menus": [
+          { "id": "tm-01", "name": "Oat Latte", "category": "Kopi & Oat", "price": 17000, "normalPrice": 23000, "available": true },
+          { "id": "tm-02", "name": "Aren Latte", "category": "Kopi & Oat", "price": 15000, "normalPrice": 20000, "available": true },
+          { "id": "tm-03", "name": "Caffe Latte", "category": "Kopi Susu", "price": 15500, "normalPrice": 21000, "available": true },
+          { "id": "tm-04", "name": "Cappuccino", "category": "Kopi Susu", "price": 16000, "normalPrice": 21500, "available": true },
+          { "id": "tm-05", "name": "Spanish Latte", "category": "Kopi Susu", "price": 17500, "normalPrice": 23500, "available": true },
+          { "id": "tm-06", "name": "Caramel Latte", "category": "Kopi Susu", "price": 17500, "normalPrice": 23500, "available": true },
+          { "id": "tm-07", "name": "Hazelnut Latte", "category": "Kopi Susu", "price": 17500, "normalPrice": 23500, "available": true },
+          { "id": "tm-08", "name": "Vanilla Latte", "category": "Kopi Susu", "price": 17500, "normalPrice": 23500, "available": true },
+          { "id": "tm-09", "name": "Mocha Latte", "category": "Kopi Susu", "price": 18000, "normalPrice": 24000, "available": true },
+          { "id": "tm-10", "name": "Americano", "category": "Kopi Hitam", "price": 13000, "normalPrice": 17500, "available": true },
+          { "id": "tm-11", "name": "Tomoro Cloud Latte", "category": "Signature", "price": 18500, "normalPrice": 25000, "available": true },
+          { "id": "tm-12", "name": "Matcha Latte", "category": "Non-Kopi & Teh", "price": 17500, "normalPrice": 23500, "available": true },
+          { "id": "tm-13", "name": "Chocolate", "category": "Non-Kopi & Teh", "price": 16500, "normalPrice": 22000, "available": true },
+          { "id": "tm-14", "name": "Lemon Tea", "category": "Non-Kopi & Teh", "price": 13500, "normalPrice": 18000, "available": true },
+          { "id": "tm-15", "name": "Peach Jasmine Tea", "category": "Non-Kopi & Teh", "price": 15500, "normalPrice": 21000, "available": true }
+        ]
+      },
+      {
+        "id": "fore",
+        "name": "Fore",
+        "initial": "FR",
+        "tagline": "Aren latte, pandan latte & minuman segar",
+        "coverImage": "/images/brands/fore.jpg",
+        "status": "ok",
+        "statusLabel": "Ready Order",
+        "theme": { "from": "#4d9468", "to": "#1f5a3a", "ink": "#ffffff" },
+        "outlets": [
+          { "id": "fr-bsd", "name": "Outlet BSD City" },
+          { "id": "fr-alsut", "name": "Outlet Alam Sutera" },
+          { "id": "fr-gading", "name": "Outlet Gading Serpong" }
+        ],
+        "menus": [
+          { "id": "fr-01", "name": "Fore Pandan Latte", "category": "Signature", "price": 19000, "normalPrice": 25000, "available": true },
+          { "id": "fr-02", "name": "Aren Latte", "category": "Signature", "price": 18000, "normalPrice": 24000, "available": true },
+          { "id": "fr-03", "name": "Butterscotch Sea Salt Latte", "category": "Signature", "price": 21000, "normalPrice": 28000, "available": true },
+          { "id": "fr-04", "name": "Triple Peach Americano", "category": "Signature", "price": 20500, "normalPrice": 27000, "available": true },
+          { "id": "fr-05", "name": "Caffe Latte", "category": "Kopi Susu", "price": 17500, "normalPrice": 23000, "available": true },
+          { "id": "fr-06", "name": "Cappuccino", "category": "Kopi Susu", "price": 17500, "normalPrice": 23000, "available": true },
+          { "id": "fr-07", "name": "Caramel Praline Macchiato", "category": "Kopi Susu", "price": 20500, "normalPrice": 27000, "available": true },
+          { "id": "fr-08", "name": "Manuka Americano", "category": "Kopi Hitam", "price": 18000, "normalPrice": 24000, "available": true },
+          { "id": "fr-09", "name": "Americano", "category": "Kopi Hitam", "price": 15000, "normalPrice": 20000, "available": true },
+          { "id": "fr-10", "name": "Matcha Green Tea Latte", "category": "Non-Kopi & Teh", "price": 20000, "normalPrice": 26500, "available": true },
+          { "id": "fr-11", "name": "Dark Chocolate", "category": "Non-Kopi & Teh", "price": 19500, "normalPrice": 26000, "available": true },
+          { "id": "fr-12", "name": "Nutty Oat Latte", "category": "Kopi & Oat", "price": 21000, "normalPrice": 28000, "available": true },
+          { "id": "fr-13", "name": "Hibiscus Berry Fizz", "category": "Non-Kopi & Teh", "price": 18500, "normalPrice": 24500, "available": true },
+          { "id": "fr-14", "name": "Earl Grey Milk Tea", "category": "Non-Kopi & Teh", "price": 18000, "normalPrice": 24000, "available": true },
+          { "id": "fr-15", "name": "Almond Choco Latte", "category": "Signature", "price": 20000, "normalPrice": 26500, "available": true }
+        ]
+      }
+    ]
+  }
