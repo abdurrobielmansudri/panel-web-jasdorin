@@ -1,6 +1,8 @@
 import { useEffect, useMemo, useState } from "react";
 import catalogJson from "../data/catalog.json";
 import AdminPanel from "./AdminPanel";
+import logoJasdorin from "../assets/brand/logo-jasdorin.png";
+import logoJasdorinWhite from "../assets/brand/logo-jasdorin-white.png";
 
 const INITIAL_PROVIDERS = catalogJson.providers;
 const VARIANT_OPTIONS = catalogJson.variantOptions;
@@ -32,9 +34,14 @@ function loadProvidersFromStorage() {
   }
 }
 
+function getDiscountPercent(price, normalPrice) {
+  if (!normalPrice || normalPrice <= price) return null;
+  return Math.round(((normalPrice - price) / normalPrice) * 100);
+}
+
 export default function OrderPanel() {
   const [theme, setTheme] = useState(
-    () => localStorage.getItem("jasdorin_theme") || "dark"
+    () => localStorage.getItem("jasdorin_theme") || "light"
   );
   const [isAdminView, setIsAdminView] = useState(false);
 
@@ -45,6 +52,8 @@ export default function OrderPanel() {
 
   const [selectedOutletId, setSelectedOutletId] = useState("");
   const [searchQuery, setSearchQuery] = useState("");
+  const [activeCategory, setActiveCategory] = useState("Semua");
+  const [sortBy, setSortBy] = useState("price-asc");
   const [activeMenu, setActiveMenu] = useState(null);
   const [cart, setCart] = useState([]);
   const [isCartOpen, setIsCartOpen] = useState(false);
@@ -72,16 +81,43 @@ export default function OrderPanel() {
     return () => window.removeEventListener("hashchange", onHashChange);
   }, []);
 
+  const categories = useMemo(() => {
+    const menus = currentProvider?.menus || [];
+    const unique = Array.from(
+      new Set(menus.map((m) => m.category).filter(Boolean))
+    );
+    return ["Semua", ...unique];
+  }, [currentProvider]);
+
   const filteredMenus = useMemo(() => {
     const menus = currentProvider?.menus || [];
     const q = searchQuery.trim().toLowerCase();
-    if (!q) return menus;
-    return menus.filter(
-      (m) =>
+
+    const list = menus.filter((m) => {
+      const matchCat =
+        activeCategory === "Semua" || m.category === activeCategory;
+      const matchQuery =
+        !q ||
         m.name.toLowerCase().includes(q) ||
-        (m.category && m.category.toLowerCase().includes(q))
-    );
-  }, [currentProvider, searchQuery]);
+        (m.category && m.category.toLowerCase().includes(q));
+      return matchCat && matchQuery;
+    });
+
+    if (sortBy === "price-asc") {
+      return [...list].sort((a, b) => (a.price || 0) - (b.price || 0));
+    }
+    if (sortBy === "price-desc") {
+      return [...list].sort((a, b) => (b.price || 0) - (a.price || 0));
+    }
+    if (sortBy === "discount") {
+      return [...list].sort(
+        (a, b) =>
+          (getDiscountPercent(b.price, b.normalPrice) || 0) -
+          (getDiscountPercent(a.price, a.normalPrice) || 0)
+      );
+    }
+    return list;
+  }, [currentProvider, searchQuery, activeCategory, sortBy]);
 
   const toggleTheme = () => {
     setTheme((prev) => (prev === "dark" ? "light" : "dark"));
@@ -105,12 +141,15 @@ export default function OrderPanel() {
     setSelectedProviderId(provider.id);
     setSelectedOutletId(provider.outlets?.[0]?.id || "");
     setSearchQuery("");
+    setActiveCategory("Semua");
+    setSortBy("price-asc");
     setCart([]);
   };
 
   const handleBackToBrands = () => {
     setSelectedProviderId(null);
     setSearchQuery("");
+    setActiveCategory("Semua");
     setCart([]);
   };
 
@@ -210,11 +249,21 @@ export default function OrderPanel() {
 
   return (
     <div className="op-root" data-theme={theme}>
-      <div className="op-shell">
+      <div className="op-shell op-shell-wide">
         <header className="op-header">
           <div className="op-top-bar">
             <div>
-              <h1>Jasdorin — Jasa Order Promo</h1>
+              <img
+                src={theme === "dark" ? logoJasdorinWhite : logoJasdorin}
+                alt="OTW Jasdorin by vin"
+                className="op-brand-logo"
+                style={{
+                  height: "36px",
+                  width: "auto",
+                  objectFit: "contain",
+                  display: "block",
+                }}
+              />
               <p className="op-muted" style={{ marginBottom: 8 }}>
                 {currentProvider
                   ? `Pilih outlet & menu ${currentProvider.name}, lalu bayar ke QRIS`
@@ -268,22 +317,17 @@ export default function OrderPanel() {
             </p>
 
             {!qrisImgError ? (
-              <img
-                src="/images/qris-toko.png"
+                <img
+                src="/images/payments/qris-toko.png"
                 alt="QRIS Pembayaran Jasdorin"
                 className="op-qris-img"
                 onError={() => setQrisImgError(true)}
               />
             ) : (
               <div className="op-qris-placeholder">
-                Simpan barcode QRIS kamu di <code>public/images/qris-toko.png</code>
+                Simpan barcode QRIS kamu di <code>public/images/payments/qris-toko.png</code>
               </div>
             )}
-
-            <p className="op-muted" style={{ fontSize: 12, marginBottom: 10 }}>
-              Setelah klik tombol di bawah, lampirkan foto bukti transfer QRIS
-              langsung di ruang chat WhatsApp.
-            </p>
 
             <a
               href={buildWaUrl(buildOrderWaSummary(invoice))}
@@ -341,94 +385,149 @@ export default function OrderPanel() {
           </section>
         ) : (
           <div>
-            <button
-              type="button"
-              onClick={handleBackToBrands}
-              className="op-back-btn"
-            >
-              ← Kembali ke Pilihan Brand
-            </button>
+            <div className="op-toolbar-top">
+              <button
+                type="button"
+                onClick={handleBackToBrands}
+                className="op-back-btn"
+                style={{ marginBottom: 0 }}
+              >
+                ← Ganti Brand
+              </button>
 
-            <label className="op-label" htmlFor="outlet-select">
-              Cabang / Outlet {currentProvider.name}
-            </label>
-            <select
-              id="outlet-select"
-              className="op-select"
-              value={selectedOutletId}
-              onChange={(e) => setSelectedOutletId(e.target.value)}
-            >
-              {currentProvider.outlets?.map((outlet) => (
-                <option key={outlet.id} value={outlet.id}>
-                  {outlet.name}
-                </option>
-              ))}
-            </select>
-
-            <div className="op-search-box">
-              <input
-                type="search"
-                className="op-search-input"
-                value={searchQuery}
-                onChange={(e) => setSearchQuery(e.target.value)}
-                placeholder={`Cari menu ${currentProvider.name} (contoh: aren, latte, matcha)...`}
-              />
-              {searchQuery && (
-                <button
-                  type="button"
-                  className="op-search-clear"
-                  onClick={() => setSearchQuery("")}
+              <div className="op-sort-wrap">
+                <label htmlFor="sort-select" className="op-sort-label">
+                  Urutkan:
+                </label>
+                <select
+                  id="sort-select"
+                  className="op-sort-pill"
+                  value={sortBy}
+                  onChange={(e) => setSortBy(e.target.value)}
                 >
-                  Hapus
+                  <option value="price-asc">Termurah dulu ↑</option>
+                  <option value="price-desc">Termahal dulu ↓</option>
+                  <option value="discount">Diskon terbesar</option>
+                </select>
+              </div>
+            </div>
+
+            <div className="op-filter-row">
+              <select
+                id="outlet-select"
+                className="op-select op-outlet-compact"
+                value={selectedOutletId}
+                onChange={(e) => setSelectedOutletId(e.target.value)}
+              >
+                {currentProvider.outlets?.map((outlet) => (
+                  <option key={outlet.id} value={outlet.id}>
+                    {outlet.name}
+                  </option>
+                ))}
+              </select>
+
+              <div className="op-search-box" style={{ marginTop: 0, flex: 1 }}>
+                <input
+                  type="search"
+                  className="op-search-input"
+                  value={searchQuery}
+                  onChange={(e) => setSearchQuery(e.target.value)}
+                  placeholder={`Cari menu ${currentProvider.name}...`}
+                />
+                {searchQuery && (
+                  <button
+                    type="button"
+                    className="op-search-clear"
+                    onClick={() => setSearchQuery("")}
+                  >
+                    Hapus
+                  </button>
+                )}
+              </div>
+            </div>
+
+            <div className="op-category-tabs" role="tablist">
+              {categories.map((cat) => (
+                <button
+                  key={cat}
+                  type="button"
+                  role="tab"
+                  aria-selected={activeCategory === cat}
+                  onClick={() => setActiveCategory(cat)}
+                  className={`op-cat-tab ${
+                    activeCategory === cat ? "is-active" : ""
+                  }`}
+                >
+                  {cat}
                 </button>
-              )}
+              ))}
             </div>
 
             {filteredMenus.length === 0 ? (
               <div className="op-empty-state">
                 <p className="op-muted" style={{ marginBottom: 8 }}>
-                  Menu dengan kata kunci &ldquo;{searchQuery}&rdquo; tidak
-                  ditemukan di {currentProvider.name}.
+                  Menu tidak ditemukan di kategori {activeCategory}.
                 </p>
                 <button
                   type="button"
                   className="op-chip"
-                  onClick={() => setSearchQuery("")}
+                  onClick={() => {
+                    setSearchQuery("");
+                    setActiveCategory("Semua");
+                  }}
                 >
-                  Tampilkan Semua Menu
+                  Reset Filter
                 </button>
               </div>
             ) : (
-              <section className="op-menu-list">
-                {filteredMenus.map((menu) => (
-                  <div key={menu.id} className="op-menu-card">
-                    <div>
-                      <span className="op-muted" style={{ fontSize: 11 }}>
-                        {menu.category}
-                      </span>
-                      <h3 className="op-menu-title">{menu.name}</h3>
-                      <div>
-                        <span className="op-price-now">
-                          {formatRupiah(menu.price)}
-                        </span>
-                        {menu.normalPrice && (
-                          <span className="op-price-old">
-                            {formatRupiah(menu.normalPrice)}
-                          </span>
-                        )}
-                      </div>
-                    </div>
-
-                    <button
-                      type="button"
-                      disabled={!menu.available}
-                      onClick={() => setActiveMenu(menu)}
-                      className="op-btn-pick"
+              <section className="op-catalog-grid">
+                {filteredMenus.map((menu) => {
+                  const disc = getDiscountPercent(menu.price, menu.normalPrice);
+                  return (
+                    <article
+                      key={menu.id}
+                      className={`op-product-card ${
+                        !menu.available ? "is-soldout" : ""
+                      }`}
                     >
-                      {menu.available ? "+ Pilih" : "Habis"}
-                    </button>
-                  </div>
-                ))}
+                      <div className="op-product-thumb">
+                        {disc && <span className="op-badge-new">-{disc}%</span>}
+                        <MenuThumbImage
+                          src={menu.image || currentProvider.coverImage}
+                          alt={menu.name}
+                          fallbackText={currentProvider.initial}
+                        />
+                      </div>
+
+                      <div className="op-product-body">
+                        <h3 className="op-product-name">{menu.name}</h3>
+                        <div className="op-product-meta">
+                          {menu.normalPrice && menu.normalPrice > menu.price && (
+                            <span className="op-product-old">
+                              {formatRupiah(menu.normalPrice)}
+                            </span>
+                          )}
+                          <span className="op-product-price">
+                            {formatRupiah(menu.price)}
+                          </span>
+                          {disc && (
+                            <span className="op-disc-pill">-{disc}%</span>
+                          )}
+                        </div>
+                      </div>
+
+                      <button
+                        type="button"
+                        disabled={!menu.available}
+                        onClick={() => setActiveMenu(menu)}
+                        className="op-fab-add"
+                        aria-label={`Pilih ${menu.name}`}
+                      >
+                        {menu.available ? "+" : "×"}
+                      </button>
+                    </article>
+                  );
+                })}
               </section>
             )}
           </div>
@@ -571,6 +670,22 @@ export default function OrderPanel() {
         </div>
       )}
     </div>
+  );
+}
+
+function MenuThumbImage({ src, alt, fallbackText }) {
+  const [failed, setFailed] = useState(false);
+  if (failed || !src) {
+    return <div className="op-product-fallback">{fallbackText}</div>;
+  }
+  return (
+    <img
+      src={src}
+      alt={alt}
+      className="op-product-img"
+      loading="lazy"
+      onError={() => setFailed(true)}
+    />
   );
 }
 

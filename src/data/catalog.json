@@ -1,108 +1,3599 @@
 {
-    "variantOptions": {
-      "sizes": [
-        { "label": "Regular", "extraPrice": 0 },
-        { "label": "Large", "extraPrice": 3000 }
-      ],
-      "sugars": ["Normal Sugar", "Less Sugar", "No Sugar"],
-      "ices": ["Normal Ice", "Less Ice", "No Ice"]
-    },
-    "providers": [
+  "variantOptions": {
+    "sizes": [
       {
-        "id": "kopi-kenangan",
-        "name": "Kopi Kenangan",
-        "initial": "KK",
-        "tagline": "Kopi susu gula aren, kopi klasik & minuman favorit",
-        "coverImage": "/images/brands/kopi-kenangan.jpg",
-        "status": "ok",
-        "statusLabel": "Ready Order",
-        "theme": { "from": "#dc2626", "to": "#991b1b", "ink": "#ffffff" },
-        "outlets": [
-          { "id": "bsd-ice", "name": "Outlet BSD - ICE" },
-          { "id": "alsut", "name": "Outlet Alam Sutera" },
-          { "id": "gading-serpong", "name": "Outlet Gading Serpong" }
-        ],
-        "menus": [
-          { "id": "kk-01", "name": "Kopi Kenangan Mantan", "category": "Kopi Susu Gula Aren", "price": 16500, "normalPrice": 22000, "available": true },
-          { "id": "kk-02", "name": "Black Aren", "category": "Kopi Susu Gula Aren", "price": 15000, "normalPrice": 20000, "available": true },
-          { "id": "kk-03", "name": "Kopi Kenangan Mantan + Boba", "category": "Kopi Susu Gula Aren", "price": 19500, "normalPrice": 26000, "available": true },
-          { "id": "kk-04", "name": "Kopi Kenangan Mantan + Grass Jelly", "category": "Kopi Susu Gula Aren", "price": 19000, "normalPrice": 25500, "available": true },
-          { "id": "kk-05", "name": "Kopi Sultan", "category": "Signature", "price": 21000, "normalPrice": 28000, "available": true },
-          { "id": "kk-06", "name": "Salted Caramel Latte", "category": "Kopi Susu", "price": 18500, "normalPrice": 24500, "available": true },
-          { "id": "kk-07", "name": "Caramel Macchiato", "category": "Kopi Susu", "price": 18500, "normalPrice": 24500, "available": true },
-          { "id": "kk-08", "name": "Caffe Latte", "category": "Kopi Susu", "price": 16000, "normalPrice": 21500, "available": true },
-          { "id": "kk-09", "name": "Cappuccino", "category": "Kopi Susu", "price": 16500, "normalPrice": 22000, "available": true },
-          { "id": "kk-10", "name": "Americano", "category": "Kopi Hitam", "price": 13500, "normalPrice": 18000, "available": true },
-          { "id": "kk-11", "name": "Thai Tea", "category": "Non-Kopi & Teh", "price": 14500, "normalPrice": 19500, "available": true },
-          { "id": "kk-12", "name": "Matcha Latte", "category": "Non-Kopi & Teh", "price": 17500, "normalPrice": 23000, "available": true },
-          { "id": "kk-13", "name": "Chocolate", "category": "Non-Kopi & Teh", "price": 16500, "normalPrice": 22000, "available": true },
-          { "id": "kk-14", "name": "Choco Rum Regal", "category": "Non-Kopi & Teh", "price": 18500, "normalPrice": 24500, "available": true },
-          { "id": "kk-15", "name": "Lemon Black Tea", "category": "Non-Kopi & Teh", "price": 14000, "normalPrice": 18500, "available": true }
-        ]
+        "label": "Regular",
+        "extraPrice": 0
       },
       {
-        "id": "tomoro",
-        "name": "Tomoro",
-        "initial": "TM",
-        "tagline": "Oat latte, aren latte & seri kopi modern",
-        "coverImage": "/images/brands/tomoro.jpg",
-        "status": "ok",
-        "statusLabel": "Ready Order",
-        "theme": { "from": "#f7b53d", "to": "#e58a0b", "ink": "#2a1a00" },
-        "outlets": [
-          { "id": "tm-bsd", "name": "Outlet BSD" },
-          { "id": "tm-alsut", "name": "Outlet Alam Sutera" },
-          { "id": "tm-gading", "name": "Outlet Gading Serpong" }
-        ],
-        "menus": [
-          { "id": "tm-01", "name": "Oat Latte", "category": "Kopi & Oat", "price": 17000, "normalPrice": 23000, "available": true },
-          { "id": "tm-02", "name": "Aren Latte", "category": "Kopi & Oat", "price": 15000, "normalPrice": 20000, "available": true },
-          { "id": "tm-03", "name": "Caffe Latte", "category": "Kopi Susu", "price": 15500, "normalPrice": 21000, "available": true },
-          { "id": "tm-04", "name": "Cappuccino", "category": "Kopi Susu", "price": 16000, "normalPrice": 21500, "available": true },
-          { "id": "tm-05", "name": "Spanish Latte", "category": "Kopi Susu", "price": 17500, "normalPrice": 23500, "available": true },
-          { "id": "tm-06", "name": "Caramel Latte", "category": "Kopi Susu", "price": 17500, "normalPrice": 23500, "available": true },
-          { "id": "tm-07", "name": "Hazelnut Latte", "category": "Kopi Susu", "price": 17500, "normalPrice": 23500, "available": true },
-          { "id": "tm-08", "name": "Vanilla Latte", "category": "Kopi Susu", "price": 17500, "normalPrice": 23500, "available": true },
-          { "id": "tm-09", "name": "Mocha Latte", "category": "Kopi Susu", "price": 18000, "normalPrice": 24000, "available": true },
-          { "id": "tm-10", "name": "Americano", "category": "Kopi Hitam", "price": 13000, "normalPrice": 17500, "available": true },
-          { "id": "tm-11", "name": "Tomoro Cloud Latte", "category": "Signature", "price": 18500, "normalPrice": 25000, "available": true },
-          { "id": "tm-12", "name": "Matcha Latte", "category": "Non-Kopi & Teh", "price": 17500, "normalPrice": 23500, "available": true },
-          { "id": "tm-13", "name": "Chocolate", "category": "Non-Kopi & Teh", "price": 16500, "normalPrice": 22000, "available": true },
-          { "id": "tm-14", "name": "Lemon Tea", "category": "Non-Kopi & Teh", "price": 13500, "normalPrice": 18000, "available": true },
-          { "id": "tm-15", "name": "Peach Jasmine Tea", "category": "Non-Kopi & Teh", "price": 15500, "normalPrice": 21000, "available": true }
-        ]
-      },
-      {
-        "id": "fore",
-        "name": "Fore",
-        "initial": "FR",
-        "tagline": "Aren latte, pandan latte & minuman segar",
-        "coverImage": "/images/brands/fore.jpg",
-        "status": "ok",
-        "statusLabel": "Ready Order",
-        "theme": { "from": "#4d9468", "to": "#1f5a3a", "ink": "#ffffff" },
-        "outlets": [
-          { "id": "fr-bsd", "name": "Outlet BSD City" },
-          { "id": "fr-alsut", "name": "Outlet Alam Sutera" },
-          { "id": "fr-gading", "name": "Outlet Gading Serpong" }
-        ],
-        "menus": [
-          { "id": "fr-01", "name": "Fore Pandan Latte", "category": "Signature", "price": 19000, "normalPrice": 25000, "available": true },
-          { "id": "fr-02", "name": "Aren Latte", "category": "Signature", "price": 18000, "normalPrice": 24000, "available": true },
-          { "id": "fr-03", "name": "Butterscotch Sea Salt Latte", "category": "Signature", "price": 21000, "normalPrice": 28000, "available": true },
-          { "id": "fr-04", "name": "Triple Peach Americano", "category": "Signature", "price": 20500, "normalPrice": 27000, "available": true },
-          { "id": "fr-05", "name": "Caffe Latte", "category": "Kopi Susu", "price": 17500, "normalPrice": 23000, "available": true },
-          { "id": "fr-06", "name": "Cappuccino", "category": "Kopi Susu", "price": 17500, "normalPrice": 23000, "available": true },
-          { "id": "fr-07", "name": "Caramel Praline Macchiato", "category": "Kopi Susu", "price": 20500, "normalPrice": 27000, "available": true },
-          { "id": "fr-08", "name": "Manuka Americano", "category": "Kopi Hitam", "price": 18000, "normalPrice": 24000, "available": true },
-          { "id": "fr-09", "name": "Americano", "category": "Kopi Hitam", "price": 15000, "normalPrice": 20000, "available": true },
-          { "id": "fr-10", "name": "Matcha Green Tea Latte", "category": "Non-Kopi & Teh", "price": 20000, "normalPrice": 26500, "available": true },
-          { "id": "fr-11", "name": "Dark Chocolate", "category": "Non-Kopi & Teh", "price": 19500, "normalPrice": 26000, "available": true },
-          { "id": "fr-12", "name": "Nutty Oat Latte", "category": "Kopi & Oat", "price": 21000, "normalPrice": 28000, "available": true },
-          { "id": "fr-13", "name": "Hibiscus Berry Fizz", "category": "Non-Kopi & Teh", "price": 18500, "normalPrice": 24500, "available": true },
-          { "id": "fr-14", "name": "Earl Grey Milk Tea", "category": "Non-Kopi & Teh", "price": 18000, "normalPrice": 24000, "available": true },
-          { "id": "fr-15", "name": "Almond Choco Latte", "category": "Signature", "price": 20000, "normalPrice": 26500, "available": true }
-        ]
+        "label": "Large",
+        "extraPrice": 3000
       }
+    ],
+    "sugars": [
+      "Normal Sugar",
+      "Less Sugar",
+      "No Sugar"
+    ],
+    "ices": [
+      "Normal Ice",
+      "Less Ice",
+      "No Ice"
     ]
-  }
+  },
+  "providers": [
+    {
+      "id": "kopi-kenangan",
+      "name": "Kopi Kenangan",
+      "initial": "KK",
+      "tagline": "Kopi susu gula aren, kopi klasik & minuman favorit",
+      "coverImage": "/images/brands/kopi-kenangan.jpg",
+      "status": "ok",
+      "statusLabel": "Ready Order",
+      "theme": {
+        "from": "#dc2626",
+        "to": "#991b1b",
+        "ink": "#ffffff"
+      },
+      "outlets": [
+        {
+          "id": "bsd-ice",
+          "name": "Outlet BSD - ICE"
+        },
+        {
+          "id": "alsut",
+          "name": "Outlet Alam Sutera"
+        },
+        {
+          "id": "gading-serpong",
+          "name": "Outlet Gading Serpong"
+        }
+      ],
+      "menus": [
+        {
+          "id": "kk-001",
+          "name": "Vanilla Cream Long Bread",
+          "category": "Baru!",
+          "price": 13000,
+          "normalPrice": 13000,
+          "available": true,
+          "image": "/images/menus/kopken/Vanilla Cream Long Bread.jpg"
+        },
+        {
+          "id": "kk-002",
+          "name": "Taro Cloud Latte",
+          "category": "Coffee",
+          "price": 22000,
+          "normalPrice": 22000,
+          "available": true,
+          "image": "/images/menus/kopken/Taro Cloud Latte.jpg"
+        },
+        {
+          "id": "kk-003",
+          "name": "OG Aren Speculoos Latte",
+          "category": "Coffee",
+          "price": 21000,
+          "normalPrice": 21000,
+          "available": true,
+          "image": "/images/menus/kopken/OG Aren Speculoos Latte.jpg"
+        },
+        {
+          "id": "kk-004",
+          "name": "Dua Shot OG Aren",
+          "category": "Coffee",
+          "price": 25000,
+          "normalPrice": 25000,
+          "available": true,
+          "image": "/images/menus/kopken/Dua Shot OG Aren.jpg"
+        },
+        {
+          "id": "kk-005",
+          "name": "Pistachio Aren Latte",
+          "category": "Coffee",
+          "price": 20000,
+          "normalPrice": 20000,
+          "available": true,
+          "image": "/images/menus/kopken/Pistachio Aren Latte.jpg"
+        },
+        {
+          "id": "kk-006",
+          "name": "Cafe Malt Latte",
+          "category": "Coffee",
+          "price": 24000,
+          "normalPrice": 24000,
+          "available": true,
+          "image": "/images/menus/kopken/Cafe Malt Latte.jpg"
+        },
+        {
+          "id": "kk-007",
+          "name": "Kopi Kenangan Mantan",
+          "category": "Coffee",
+          "price": 19000,
+          "normalPrice": 19000,
+          "available": true,
+          "image": "/images/menus/kopken/Kopi Kenangan Mantan.jpg"
+        },
+        {
+          "id": "kk-008",
+          "name": "Caramel Latte",
+          "category": "Coffee",
+          "price": 27000,
+          "normalPrice": 27000,
+          "available": true,
+          "image": "/images/menus/kopken/Caramel Latte.jpg"
+        },
+        {
+          "id": "kk-009",
+          "name": "Dua Shot Iced Shaken",
+          "category": "Coffee",
+          "price": 29000,
+          "normalPrice": 29000,
+          "available": true,
+          "image": "/images/menus/kopken/Dua Shot Iced Shaken.jpg"
+        },
+        {
+          "id": "kk-010",
+          "name": "Caramel Macchiato",
+          "category": "Coffee",
+          "price": 29000,
+          "normalPrice": 29000,
+          "available": true,
+          "image": "/images/menus/kopken/Caramel Macchiato.jpg"
+        },
+        {
+          "id": "kk-011",
+          "name": "Hazelnut Latte",
+          "category": "Coffee",
+          "price": 27000,
+          "normalPrice": 27000,
+          "available": true,
+          "image": "/images/menus/kopken/Hazelnut Latte.jpg"
+        },
+        {
+          "id": "kk-012",
+          "name": "Kopi Susu Black Aren",
+          "category": "Coffee",
+          "price": 22000,
+          "normalPrice": 22000,
+          "available": true,
+          "image": "/images/menus/kopken/Kopi Susu Black Aren.jpg"
+        },
+        {
+          "id": "kk-013",
+          "name": "Matcha Espresso",
+          "category": "Coffee",
+          "price": 27000,
+          "normalPrice": 27000,
+          "available": true,
+          "image": "/images/menus/kopken/Matcha Espresso.jpg"
+        },
+        {
+          "id": "kk-014",
+          "name": "Mocha Latte",
+          "category": "Coffee",
+          "price": 29000,
+          "normalPrice": 29000,
+          "available": true,
+          "image": "/images/menus/kopken/Mocha Latte.jpg"
+        },
+        {
+          "id": "kk-015",
+          "name": "Vanilla Latte",
+          "category": "Coffee",
+          "price": 27000,
+          "normalPrice": 27000,
+          "available": true,
+          "image": "/images/menus/kopken/Vanilla Latte.jpg"
+        },
+        {
+          "id": "kk-016",
+          "name": "Avocado Coffee",
+          "category": "Coffee",
+          "price": 29000,
+          "normalPrice": 29000,
+          "available": true,
+          "image": "/images/menus/kopken/Avocado Coffee.jpg"
+        },
+        {
+          "id": "kk-017",
+          "name": "Spanish Latte",
+          "category": "Coffee",
+          "price": 20000,
+          "normalPrice": 20000,
+          "available": true,
+          "image": "/images/menus/kopken/Spanish Latte.jpg"
+        },
+        {
+          "id": "kk-018",
+          "name": "Creamy Aren Latte",
+          "category": "Coffee",
+          "price": 23000,
+          "normalPrice": 23000,
+          "available": true,
+          "image": "/images/menus/kopken/Creamy Aren Latte.jpg"
+        },
+        {
+          "id": "kk-019",
+          "name": "Butterscotch Aren Latte",
+          "category": "Coffee",
+          "price": 21000,
+          "normalPrice": 21000,
+          "available": true,
+          "image": "/images/menus/kopken/Butterscotch Aren Latte.jpg"
+        },
+        {
+          "id": "kk-020",
+          "name": "Butterscotch Sea Salt Latte",
+          "category": "Coffee",
+          "price": 26000,
+          "normalPrice": 26000,
+          "available": true,
+          "image": "/images/menus/kopken/Butterscotch Sea Salt Latte.jpg"
+        },
+        {
+          "id": "kk-021",
+          "name": "Americano",
+          "category": "Coffee",
+          "price": 17000,
+          "normalPrice": 17000,
+          "available": true,
+          "image": "/images/menus/kopken/Americano.jpg"
+        },
+        {
+          "id": "kk-022",
+          "name": "Cappuccino",
+          "category": "Coffee",
+          "price": 23000,
+          "normalPrice": 23000,
+          "available": true,
+          "image": "/images/menus/kopken/Cappuccino.jpg"
+        },
+        {
+          "id": "kk-023",
+          "name": "Latte",
+          "category": "Coffee",
+          "price": 23000,
+          "normalPrice": 23000,
+          "available": true,
+          "image": "/images/menus/kopken/Latte.jpg"
+        },
+        {
+          "id": "kk-024",
+          "name": "Oatside Latte",
+          "category": "Coffee",
+          "price": 26000,
+          "normalPrice": 26000,
+          "available": true,
+          "image": "/images/menus/kopken/Oatside Latte.jpg"
+        },
+        {
+          "id": "kk-025",
+          "name": "Oatside Kopi Kenangan Mantan",
+          "category": "Coffee",
+          "price": 23000,
+          "normalPrice": 23000,
+          "available": true,
+          "image": "/images/menus/kopken/Oatside Kopi Kenangan Mantan.jpg"
+        },
+        {
+          "id": "kk-026",
+          "name": "Seliter Kenangan - Americano",
+          "category": "Coffee",
+          "price": 75000,
+          "normalPrice": 75000,
+          "available": true,
+          "image": "/images/menus/kopken/Seliter Kenangan - Americano.jpg"
+        },
+        {
+          "id": "kk-027",
+          "name": "Seliter Kenangan - Kopi Kenangan Mantan",
+          "category": "Coffee",
+          "price": 90000,
+          "normalPrice": 90000,
+          "available": true,
+          "image": "/images/menus/kopken/Seliter Kenangan - Kopi Kenangan Mantan.jpg"
+        },
+        {
+          "id": "kk-028",
+          "name": "Seliter Kenangan - Latte",
+          "category": "Coffee",
+          "price": 90000,
+          "normalPrice": 90000,
+          "available": true,
+          "image": "/images/menus/kopken/Seliter Kenangan - Latte.jpg"
+        },
+        {
+          "id": "kk-029",
+          "name": "Seliter Kenangan - Caramel Macchiato",
+          "category": "Coffee",
+          "price": 100000,
+          "normalPrice": 100000,
+          "available": true,
+          "image": "/images/menus/kopken/Seliter Kenangan - Caramel Macchiato.jpg"
+        },
+        {
+          "id": "kk-030",
+          "name": "Seliter Kenangan - Kopi Susu Black Aren",
+          "category": "Coffee",
+          "price": 95000,
+          "normalPrice": 95000,
+          "available": true,
+          "image": "/images/menus/kopken/Seliter Kenangan - Kopi Susu Black Aren.jpg"
+        },
+        {
+          "id": "kk-031",
+          "name": "Chamomile Tea",
+          "category": "Non Coffee",
+          "price": 17000,
+          "normalPrice": 17000,
+          "available": true,
+          "image": "/images/menus/kopken/Chamomile Tea.jpg"
+        },
+        {
+          "id": "kk-032",
+          "name": "Earl Grey Tea",
+          "category": "Non Coffee",
+          "price": 17000,
+          "normalPrice": 17000,
+          "available": true,
+          "image": "/images/menus/kopken/Earl Grey Tea.jpg"
+        },
+        {
+          "id": "kk-033",
+          "name": "Jasmine Green Tea",
+          "category": "Non Coffee",
+          "price": 17000,
+          "normalPrice": 17000,
+          "available": true,
+          "image": "/images/menus/kopken/Jasmine Green Tea.jpg"
+        },
+        {
+          "id": "kk-034",
+          "name": "English Breakfast Tea",
+          "category": "Non Coffee",
+          "price": 17000,
+          "normalPrice": 17000,
+          "available": true,
+          "image": "/images/menus/kopken/English Breakfast Tea.jpg"
+        },
+        {
+          "id": "kk-035",
+          "name": "Taro Milk",
+          "category": "Non Coffee",
+          "price": 19000,
+          "normalPrice": 19000,
+          "available": true,
+          "image": "/images/menus/kopken/Taro Milk.jpg"
+        },
+        {
+          "id": "kk-036",
+          "name": "Taro Cloud Milk Tea",
+          "category": "Non Coffee",
+          "price": 19000,
+          "normalPrice": 19000,
+          "available": true,
+          "image": "/images/menus/kopken/Taro Cloud Milk Tea.jpg"
+        },
+        {
+          "id": "kk-037",
+          "name": "OG Thai Tea",
+          "category": "Non Coffee",
+          "price": 20000,
+          "normalPrice": 20000,
+          "available": true,
+          "image": "/images/menus/kopken/OG Thai Tea.jpg"
+        },
+        {
+          "id": "kk-038",
+          "name": "OG Aren Milky Speculoos",
+          "category": "Non Coffee",
+          "price": 23000,
+          "normalPrice": 23000,
+          "available": true,
+          "image": "/images/menus/kopken/OG Aren Milky Speculoos.jpg"
+        },
+        {
+          "id": "kk-039",
+          "name": "Butterscotch Sea Salt Crumble",
+          "category": "Non Coffee",
+          "price": 23000,
+          "normalPrice": 23000,
+          "available": true,
+          "image": "/images/menus/kopken/Butterscotch Sea Salt Crumble.jpg"
+        },
+        {
+          "id": "kk-040",
+          "name": "Milk Oreo Crumble",
+          "category": "Non Coffee",
+          "price": 27000,
+          "normalPrice": 27000,
+          "available": true,
+          "image": "/images/menus/kopken/Milk Oreo Crumble.jpg"
+        },
+        {
+          "id": "kk-041",
+          "name": "Babyccino",
+          "category": "Non Coffee",
+          "price": 20000,
+          "normalPrice": 20000,
+          "available": true,
+          "image": "/images/menus/kopken/Babyccino.jpg"
+        },
+        {
+          "id": "kk-042",
+          "name": "Hazelnut Choco Milk Tea",
+          "category": "Non Coffee",
+          "price": 23000,
+          "normalPrice": 23000,
+          "available": true,
+          "image": "/images/menus/kopken/Hazelnut Choco Milk Tea.jpg"
+        },
+        {
+          "id": "kk-043",
+          "name": "Avocado Caramel",
+          "category": "Non Coffee",
+          "price": 29000,
+          "normalPrice": 29000,
+          "available": true,
+          "image": "/images/menus/kopken/Avocado Caramel.jpg"
+        },
+        {
+          "id": "kk-044",
+          "name": "Avocado Milk",
+          "category": "Non Coffee",
+          "price": 25000,
+          "normalPrice": 25000,
+          "available": true,
+          "image": "/images/menus/kopken/Avocado Milk.jpg"
+        },
+        {
+          "id": "kk-045",
+          "name": "Caramel Dutch Choco",
+          "category": "Non Coffee",
+          "price": 29000,
+          "normalPrice": 29000,
+          "available": true,
+          "image": "/images/menus/kopken/Caramel Dutch Choco.jpg"
+        },
+        {
+          "id": "kk-046",
+          "name": "Dutch Chocolate",
+          "category": "Non Coffee",
+          "price": 27000,
+          "normalPrice": 27000,
+          "available": true,
+          "image": "/images/menus/kopken/Dutch Chocolate.jpg"
+        },
+        {
+          "id": "kk-047",
+          "name": "Hazelnut Dutch Choco",
+          "category": "Non Coffee",
+          "price": 29000,
+          "normalPrice": 29000,
+          "available": true,
+          "image": "/images/menus/kopken/Hazelnut Dutch Choco.jpg"
+        },
+        {
+          "id": "kk-048",
+          "name": "Lemon Black Tea",
+          "category": "Non Coffee",
+          "price": 18000,
+          "normalPrice": 18000,
+          "available": true,
+          "image": "/images/menus/kopken/Lemon Black Tea.jpg"
+        },
+        {
+          "id": "kk-049",
+          "name": "Kenangan Milk Tea",
+          "category": "Non Coffee",
+          "price": 22000,
+          "normalPrice": 22000,
+          "available": true,
+          "image": "/images/menus/kopken/Kenangan Milk Tea.jpg"
+        },
+        {
+          "id": "kk-050",
+          "name": "Milo Dinosaurus",
+          "category": "Non Coffee",
+          "price": 24000,
+          "normalPrice": 24000,
+          "available": true,
+          "image": "/images/menus/kopken/Milo Dinosaurus.jpg"
+        },
+        {
+          "id": "kk-051",
+          "name": "Oreo Shake",
+          "category": "Non Coffee",
+          "price": 27000,
+          "normalPrice": 27000,
+          "available": true,
+          "image": "/images/menus/kopken/Oreo Shake.jpg"
+        },
+        {
+          "id": "kk-052",
+          "name": "Raspberry Hibiscus",
+          "category": "Non Coffee",
+          "price": 21000,
+          "normalPrice": 21000,
+          "available": true,
+          "image": "/images/menus/kopken/Raspberry Hibiscus.jpg"
+        },
+        {
+          "id": "kk-053",
+          "name": "Susu Grass Jelly",
+          "category": "Non Coffee",
+          "price": 25000,
+          "normalPrice": 25000,
+          "available": true,
+          "image": "/images/menus/kopken/Susu Grass Jelly.jpg"
+        },
+        {
+          "id": "kk-054",
+          "name": "Matcha Latte",
+          "category": "Non Coffee",
+          "price": 26000,
+          "normalPrice": 26000,
+          "available": true,
+          "image": "/images/menus/kopken/Matcha Latte.jpg"
+        },
+        {
+          "id": "kk-055",
+          "name": "Oatside Matcha Latte",
+          "category": "Non Coffee",
+          "price": 26000,
+          "normalPrice": 26000,
+          "available": true,
+          "image": "/images/menus/kopken/Oatside Matcha Latte.jpg"
+        },
+        {
+          "id": "kk-056",
+          "name": "Seliter Kenangan - Thai Tea",
+          "category": "Non Coffee",
+          "price": 85000,
+          "normalPrice": 85000,
+          "available": true,
+          "image": "/images/menus/kopken/Seliter Kenangan - Thai Tea.jpg"
+        },
+        {
+          "id": "kk-057",
+          "name": "Air Mineral",
+          "category": "Non Coffee",
+          "price": 10000,
+          "normalPrice": 10000,
+          "available": true,
+          "image": "/images/menus/kopken/Air Mineral.png"
+        },
+        {
+          "id": "kk-058",
+          "name": "Butterscotch Kenangan Frappe",
+          "category": "Kenangan Frappe",
+          "price": 31000,
+          "normalPrice": 31000,
+          "available": true,
+          "image": "/images/menus/kopken/Butterscotch Kenangan Frappe.jpg"
+        },
+        {
+          "id": "kk-059",
+          "name": "Kopi Kenangan Mantan Frappe",
+          "category": "Kenangan Frappe",
+          "price": 28000,
+          "normalPrice": 28000,
+          "available": true,
+          "image": "/images/menus/kopken/Kopi Kenangan Mantan Frappe.jpg"
+        },
+        {
+          "id": "kk-060",
+          "name": "Vanilla Kenangan Frappe",
+          "category": "Kenangan Frappe",
+          "price": 26000,
+          "normalPrice": 26000,
+          "available": true,
+          "image": "/images/menus/kopken/Vanilla Kenangan Frappe.jpg"
+        },
+        {
+          "id": "kk-061",
+          "name": "Dutch Choco Kenangan Frappe",
+          "category": "Kenangan Frappe",
+          "price": 30000,
+          "normalPrice": 30000,
+          "available": true,
+          "image": "/images/menus/kopken/Dutch Choco Kenangan Frappe.jpg"
+        },
+        {
+          "id": "kk-062",
+          "name": "Bambang Choco Cheese Toast",
+          "category": "Kenangan Toast",
+          "price": 17000,
+          "normalPrice": 17000,
+          "available": true,
+          "image": "/images/menus/kopken/Bambang Choco Cheese Toast.jpg"
+        },
+        {
+          "id": "kk-063",
+          "name": "Adam Ayam Toast",
+          "category": "Kenangan Toast",
+          "price": 19000,
+          "normalPrice": 19000,
+          "available": true,
+          "image": "/images/menus/kopken/Adam Ayam Toast.jpg"
+        },
+        {
+          "id": "kk-064",
+          "name": "Wahyu Sapi Toast",
+          "category": "Kenangan Toast",
+          "price": 19000,
+          "normalPrice": 19000,
+          "available": true,
+          "image": "/images/menus/kopken/Wahyu Sapi Toast.jpg"
+        },
+        {
+          "id": "kk-065",
+          "name": "Beef & Cheese Jalapeño Bagel",
+          "category": "Food",
+          "price": 20000,
+          "normalPrice": 20000,
+          "available": true,
+          "image": "/images/menus/kopken/Beef & Cheese Jalapeño Bagel.jpg"
+        },
+        {
+          "id": "kk-066",
+          "name": "Triple Cheese Bagel",
+          "category": "Food",
+          "price": 18000,
+          "normalPrice": 18000,
+          "available": true,
+          "image": "/images/menus/kopken/Triple Cheese Bagel.jpg"
+        },
+        {
+          "id": "kk-067",
+          "name": "Double Choco Bagel",
+          "category": "Food",
+          "price": 18000,
+          "normalPrice": 18000,
+          "available": true,
+          "image": "/images/menus/kopken/Double Choco Bagel.jpg"
+        },
+        {
+          "id": "kk-068",
+          "name": "Chocolate Croissant",
+          "category": "Food",
+          "price": 19000,
+          "normalPrice": 19000,
+          "available": true,
+          "image": "/images/menus/kopken/Chocolate Croissant.jpg"
+        },
+        {
+          "id": "kk-069",
+          "name": "Chocolate Donut",
+          "category": "Food",
+          "price": 13000,
+          "normalPrice": 13000,
+          "available": true,
+          "image": "/images/menus/kopken/Chocolate Donut.jpg"
+        },
+        {
+          "id": "kk-070",
+          "name": "Sugar Donut",
+          "category": "Food",
+          "price": 10000,
+          "normalPrice": 10000,
+          "available": true,
+          "image": "/images/menus/kopken/Sugar Donut.jpg"
+        },
+        {
+          "id": "kk-071",
+          "name": "Salt Bread Original",
+          "category": "Food",
+          "price": 11000,
+          "normalPrice": 11000,
+          "available": true,
+          "image": "/images/menus/kopken/Salt Bread Original.jpg"
+        },
+        {
+          "id": "kk-072",
+          "name": "Roti Coklat Klasik",
+          "category": "Food",
+          "price": 9000,
+          "normalPrice": 9000,
+          "available": true,
+          "image": "/images/menus/kopken/Roti Coklat Klasik.jpg"
+        },
+        {
+          "id": "kk-073",
+          "name": "Roti Susu Manis",
+          "category": "Food",
+          "price": 10000,
+          "normalPrice": 10000,
+          "available": true,
+          "image": "/images/menus/kopken/Roti Susu Manis.jpg"
+        },
+        {
+          "id": "kk-074",
+          "name": "Roti Keju Manis",
+          "category": "Food",
+          "price": 13000,
+          "normalPrice": 13000,
+          "available": true,
+          "image": "/images/menus/kopken/Roti Keju Manis.jpg"
+        },
+        {
+          "id": "kk-075",
+          "name": "Choco Chip Cookies",
+          "category": "Food",
+          "price": 14000,
+          "normalPrice": 14000,
+          "available": true,
+          "image": "/images/menus/kopken/Choco Chip Cookies.jpg"
+        },
+        {
+          "id": "kk-076",
+          "name": "Friend Chip Cookie",
+          "category": "Food",
+          "price": 17000,
+          "normalPrice": 17000,
+          "available": true,
+          "image": "/images/menus/kopken/Friend Chip Cookie.jpg"
+        },
+        {
+          "id": "kk-077",
+          "name": "Steep Coffee (Brewed)",
+          "category": "Manual Brew",
+          "price": 20000,
+          "normalPrice": 20000,
+          "available": true,
+          "image": "/images/menus/kopken/Steep Coffee (Brewed).png"
+        },
+        {
+          "id": "kk-078",
+          "name": "Steep Coffee Bag (Box)",
+          "category": "Kenangan at Home",
+          "price": 65000,
+          "normalPrice": 65000,
+          "available": true,
+          "image": "/images/menus/kopken/Steep Coffee Bag (Box).png"
+        },
+        {
+          "id": "kk-079",
+          "name": "Steep Coffee Bag (Sachet)",
+          "category": "Kenangan at Home",
+          "price": 15000,
+          "normalPrice": 15000,
+          "available": true,
+          "image": "/images/menus/kopken/Steep Coffee Bag (Sachet).png"
+        },
+        {
+          "id": "kk-080",
+          "name": "Kenangan Plushie - Fishy Society",
+          "category": "Special Merchandise",
+          "price": 69000,
+          "normalPrice": 69000,
+          "available": true,
+          "image": "/images/menus/kopken/Kenangan Plushie - Fishy Society.jpg"
+        },
+        {
+          "id": "kk-081",
+          "name": "Straw Tumbler",
+          "category": "Special Merchandise",
+          "price": 189000,
+          "normalPrice": 189000,
+          "available": true,
+          "image": "/images/menus/kopken/Straw Tumbler.jpg"
+        },
+        {
+          "id": "kk-082",
+          "name": "Flip Tumbler",
+          "category": "Special Merchandise",
+          "price": 199000,
+          "normalPrice": 199000,
+          "available": true,
+          "image": "/images/menus/kopken/Flip Tumbler.jpg"
+        },
+        {
+          "id": "kk-083",
+          "name": "Jug Tumbler",
+          "category": "Special Merchandise",
+          "price": 189000,
+          "normalPrice": 189000,
+          "available": true,
+          "image": "/images/menus/kopken/Jug Tumbler.jpg"
+        },
+        {
+          "id": "kk-084",
+          "name": "Twist Tumbler",
+          "category": "Special Merchandise",
+          "price": 219000,
+          "normalPrice": 219000,
+          "available": true,
+          "image": "/images/menus/kopken/Twist Tumbler.jpg"
+        },
+        {
+          "id": "kk-085",
+          "name": "Loop Tumbler",
+          "category": "Special Merchandise",
+          "price": 179000,
+          "normalPrice": 179000,
+          "available": true,
+          "image": "/images/menus/kopken/Loop Tumbler.jpg"
+        },
+        {
+          "id": "kk-086",
+          "name": "Cuddly Pals",
+          "category": "Special Merchandise",
+          "price": 59000,
+          "normalPrice": 59000,
+          "available": true,
+          "image": "/images/menus/kopken/Cuddly Pals.jpg"
+        },
+        {
+          "id": "kk-087",
+          "name": "Everyday Collection",
+          "category": "Special Merchandise",
+          "price": 179000,
+          "normalPrice": 179000,
+          "available": true,
+          "image": "/images/menus/kopken/Everyday Collection.jpg"
+        },
+        {
+          "id": "kk-088",
+          "name": "Little Sunshine Friends",
+          "category": "Special Merchandise",
+          "price": 49000,
+          "normalPrice": 49000,
+          "available": true,
+          "image": "/images/menus/kopken/Little Sunshine Friends.jpg"
+        },
+        {
+          "id": "kk-089",
+          "name": "OG Aren Cup Holder",
+          "category": "Special Merchandise",
+          "price": 17000,
+          "normalPrice": 17000,
+          "available": true,
+          "image": "/images/menus/kopken/OG Aren Cup Holder.jpg"
+        },
+        {
+          "id": "kk-090",
+          "name": "Creamy Cheesecake Latte",
+          "category": "Baru!",
+          "price": 22000,
+          "normalPrice": 22000,
+          "available": true,
+          "image": "/images/menus/kopken/Creamy Cheesecake Latte.jpg"
+        },
+        {
+          "id": "kk-091",
+          "name": "Taro Cloud Matcha",
+          "category": "Non Coffee",
+          "price": 22000,
+          "normalPrice": 22000,
+          "available": true,
+          "image": "/images/menus/kopken/Taro Cloud Matcha.jpg"
+        },
+        {
+          "id": "kk-092",
+          "name": "Classic Peanut Butter Panini",
+          "category": "Food",
+          "price": 17000,
+          "normalPrice": 17000,
+          "available": true,
+          "image": "/images/menus/kopken/Classic Peanut Butter Panini.jpg"
+        },
+        {
+          "id": "kk-093",
+          "name": "Choco Peanut Butter Panini",
+          "category": "Food",
+          "price": 19000,
+          "normalPrice": 19000,
+          "available": true,
+          "image": "/images/menus/kopken/Choco Peanut Butter Panini.jpg"
+        },
+        {
+          "id": "kk-094",
+          "name": "Strawberry Peanut Butter Panini",
+          "category": "Food",
+          "price": 19000,
+          "normalPrice": 19000,
+          "available": true,
+          "image": "/images/menus/kopken/Strawberry Peanut Butter Panini.jpg"
+        },
+        {
+          "id": "kk-095",
+          "name": "Butter Croissant",
+          "category": "Food",
+          "price": 15000,
+          "normalPrice": 15000,
+          "available": true,
+          "image": "/images/menus/kopken/Butter Croissant.jpg"
+        },
+        {
+          "id": "kk-096",
+          "name": "Bananachoco Soft Baked Cookie",
+          "category": "Food",
+          "price": 18000,
+          "normalPrice": 18000,
+          "available": true,
+          "image": "/images/menus/kopken/Bananachoco Soft Baked Cookie.jpg"
+        },
+        {
+          "id": "kk-097",
+          "name": "Sweet Honey Soft Baked Cookie",
+          "category": "Food",
+          "price": 17000,
+          "normalPrice": 17000,
+          "available": true,
+          "image": "/images/menus/kopken/Sweet Honey Soft Baked Cookie.jpg"
+        },
+        {
+          "id": "kk-098",
+          "name": "Oatmeal Raisin Soft Baked Cookie",
+          "category": "Food",
+          "price": 18000,
+          "normalPrice": 18000,
+          "available": true,
+          "image": "/images/menus/kopken/Oatmeal Raisin Soft Baked Cookie.jpg"
+        },
+        {
+          "id": "kk-099",
+          "name": "Roti Srikaya",
+          "category": "Food",
+          "price": 15000,
+          "normalPrice": 15000,
+          "available": true,
+          "image": "/images/menus/kopken/Roti Srikaya.jpg"
+        },
+        {
+          "id": "kk-100",
+          "name": "Drip Bag Coffee (Box)",
+          "category": "Kenangan at Home",
+          "price": 65000,
+          "normalPrice": 65000,
+          "available": true,
+          "image": "/images/menus/kopken/Drip Bag Coffee (Box).jpg"
+        },
+        {
+          "id": "kk-101",
+          "name": "Sigma Slim Bottle",
+          "category": "Special Merchandise",
+          "price": 209000,
+          "normalPrice": 209000,
+          "available": true,
+          "image": "/images/menus/kopken/Sigma Slim Bottle.jpg"
+        },
+        {
+          "id": "kk-102",
+          "name": "Sigma Neck Tumbler",
+          "category": "Special Merchandise",
+          "price": 179000,
+          "normalPrice": 179000,
+          "available": true,
+          "image": "/images/menus/kopken/Sigma Neck Tumbler.jpg"
+        },
+        {
+          "id": "kk-103",
+          "name": "Sigma Tall Cup",
+          "category": "Special Merchandise",
+          "price": 189000,
+          "normalPrice": 189000,
+          "available": true,
+          "image": "/images/menus/kopken/Sigma Tall Cup.jpg"
+        },
+        {
+          "id": "kk-104",
+          "name": "Sigma Sip Cup",
+          "category": "Special Merchandise",
+          "price": 169000,
+          "normalPrice": 169000,
+          "available": true,
+          "image": "/images/menus/kopken/Sigma Sip Cup.jpg"
+        },
+        {
+          "id": "kk-105",
+          "name": "Playsonality Classic Cup",
+          "category": "Special Merchandise",
+          "price": 169000,
+          "normalPrice": 169000,
+          "available": true,
+          "image": "/images/menus/kopken/Playsonality Classic Cup.jpg"
+        },
+        {
+          "id": "kk-106",
+          "name": "Strawberry Cheesecake Frappe",
+          "category": "Baru!",
+          "price": 45000,
+          "normalPrice": 45000,
+          "available": true,
+          "image": "/images/menus/kopken/Strawberry Cheesecake Frappe.jpg"
+        },
+        {
+          "id": "kk-107",
+          "name": "Blueberry Cheesecake Frappe",
+          "category": "Baru!",
+          "price": 45000,
+          "normalPrice": 45000,
+          "available": true,
+          "image": "/images/menus/kopken/Blueberry Cheesecake Frappe.jpg"
+        },
+        {
+          "id": "kk-108",
+          "name": "Blueberry Twist Americano",
+          "category": "Baru!",
+          "price": 38000,
+          "normalPrice": 38000,
+          "available": true,
+          "image": "/images/menus/kopken/Blueberry Twist Americano.jpg"
+        },
+        {
+          "id": "kk-109",
+          "name": "Strawberry Twist Americano",
+          "category": "Baru!",
+          "price": 38000,
+          "normalPrice": 38000,
+          "available": true,
+          "image": "/images/menus/kopken/Strawberry Twist Americano.jpg"
+        },
+        {
+          "id": "kk-110",
+          "name": "Cheesecake Velvet Latte",
+          "category": "Baru!",
+          "price": 41000,
+          "normalPrice": 41000,
+          "available": true,
+          "image": "/images/menus/kopken/Cheesecake Velvet Latte.jpg"
+        },
+        {
+          "id": "kk-111",
+          "name": "Strawberry Cheesycake",
+          "category": "Baru!",
+          "price": 23000,
+          "normalPrice": 23000,
+          "available": true,
+          "image": "/images/menus/kopken/Strawberry Cheesycake.jpg"
+        },
+        {
+          "id": "kk-112",
+          "name": "Cookies n Cream Cheesycake",
+          "category": "Baru!",
+          "price": 23000,
+          "normalPrice": 23000,
+          "available": true,
+          "image": "/images/menus/kopken/Cookies n Cream Cheesycake.jpg"
+        },
+        {
+          "id": "kk-113",
+          "name": "Cheese Cream Long Bread",
+          "category": "Baru!",
+          "price": 18000,
+          "normalPrice": 18000,
+          "available": true,
+          "image": "/images/menus/kopken/Cheese Cream Long Bread.jpg"
+        },
+        {
+          "id": "kk-114",
+          "name": "Choco Cream Long Bread",
+          "category": "Baru!",
+          "price": 18000,
+          "normalPrice": 18000,
+          "available": true,
+          "image": "/images/menus/kopken/Choco Cream Long Bread.jpg"
+        },
+        {
+          "id": "kk-115",
+          "name": "Chocolate Caramel Frappe",
+          "category": "Kenangan Frappe",
+          "price": 51000,
+          "normalPrice": 51000,
+          "available": true,
+          "image": "/images/menus/kopken/Chocolate Caramel Frappe.jpg"
+        },
+        {
+          "id": "kk-116",
+          "name": "French Vanilla Frappe",
+          "category": "Kenangan Frappe",
+          "price": 48000,
+          "normalPrice": 48000,
+          "available": true,
+          "image": "/images/menus/kopken/French Vanilla Frappe.jpg"
+        },
+        {
+          "id": "kk-117",
+          "name": "Classic Chocolate Frappe",
+          "category": "Kenangan Frappe",
+          "price": 48000,
+          "normalPrice": 48000,
+          "available": true,
+          "image": "/images/menus/kopken/Classic Chocolate Frappe.jpg"
+        },
+        {
+          "id": "kk-118",
+          "name": "Gula Melaka Frappe",
+          "category": "Kenangan Frappe",
+          "price": 45000,
+          "normalPrice": 45000,
+          "available": true,
+          "image": "/images/menus/kopken/Gula Melaka Frappe.jpg"
+        },
+        {
+          "id": "kk-119",
+          "name": "Salt Bread Choco Butter",
+          "category": "Food",
+          "price": 15000,
+          "normalPrice": 15000,
+          "available": true,
+          "image": "/images/menus/kopken/Salt Bread Choco Butter.jpg"
+        },
+        {
+          "id": "kk-120",
+          "name": "Triple Cheese",
+          "category": "Boulangerie",
+          "price": 32000,
+          "normalPrice": 32000,
+          "available": true,
+          "image": "/images/menus/kopken/Triple Cheese.jpg"
+        },
+        {
+          "id": "kk-121",
+          "name": "Beef Teriyaki",
+          "category": "Boulangerie",
+          "price": 35000,
+          "normalPrice": 35000,
+          "available": true,
+          "image": "/images/menus/kopken/Beef Teriyaki.jpg"
+        },
+        {
+          "id": "kk-122",
+          "name": "Bolognese Twist",
+          "category": "Boulangerie",
+          "price": 35000,
+          "normalPrice": 35000,
+          "available": true,
+          "image": "/images/menus/kopken/Bolognese Twist.jpg"
+        },
+        {
+          "id": "kk-123",
+          "name": "Smoked Beef Melt",
+          "category": "Boulangerie",
+          "price": 35000,
+          "normalPrice": 35000,
+          "available": true,
+          "image": "/images/menus/kopken/Smoked Beef Melt.jpg"
+        },
+        {
+          "id": "kk-124",
+          "name": "Nutella Swirl",
+          "category": "Boulangerie",
+          "price": 32000,
+          "normalPrice": 32000,
+          "available": true,
+          "image": "/images/menus/kopken/Nutella Swirl.jpg"
+        },
+        {
+          "id": "kk-125",
+          "name": "Ovomaltine Ribbon",
+          "category": "Boulangerie",
+          "price": 32000,
+          "normalPrice": 32000,
+          "available": true,
+          "image": "/images/menus/kopken/Ovomaltine Ribbon.jpg"
+        },
+        {
+          "id": "kk-126",
+          "name": "Pain au Chocolat",
+          "category": "Boulangerie",
+          "price": 27000,
+          "normalPrice": 27000,
+          "available": true,
+          "image": "/images/menus/kopken/Pain au Chocolat.jpg"
+        },
+        {
+          "id": "kk-127",
+          "name": "Vanilla Bombolone",
+          "category": "Boulangerie",
+          "price": 22000,
+          "normalPrice": 22000,
+          "available": true,
+          "image": "/images/menus/kopken/Vanilla Bombolone.jpg"
+        },
+        {
+          "id": "kk-128",
+          "name": "Coffee Bombolone",
+          "category": "Boulangerie",
+          "price": 22000,
+          "normalPrice": 22000,
+          "available": true,
+          "image": "/images/menus/kopken/Coffee Bombolone.jpg"
+        },
+        {
+          "id": "kk-129",
+          "name": "Cream Cheese Bombolone",
+          "category": "Boulangerie",
+          "price": 22000,
+          "normalPrice": 22000,
+          "available": true,
+          "image": "/images/menus/kopken/Cream Cheese Bombolone.jpg"
+        },
+        {
+          "id": "kk-130",
+          "name": "Double Shot Melaka Crumble Latte",
+          "category": "Coffee",
+          "price": 36000,
+          "normalPrice": 36000,
+          "available": true,
+          "image": "/images/menus/kopken/Double Shot Melaka Crumble Latte.jpg"
+        },
+        {
+          "id": "kk-131",
+          "name": "Chocolate Mocha Caramel",
+          "category": "Coffee",
+          "price": 44000,
+          "normalPrice": 44000,
+          "available": true,
+          "image": "/images/menus/kopken/Chocolate Mocha Caramel.jpg"
+        },
+        {
+          "id": "kk-132",
+          "name": "Gula Melaka Americano",
+          "category": "Coffee",
+          "price": 34000,
+          "normalPrice": 34000,
+          "available": true,
+          "image": "/images/menus/kopken/Gula Melaka Americano.jpg"
+        },
+        {
+          "id": "kk-133",
+          "name": "Creamy Kenangan Latte",
+          "category": "Coffee",
+          "price": 44000,
+          "normalPrice": 44000,
+          "available": true,
+          "image": "/images/menus/kopken/Creamy Kenangan Latte.jpg"
+        },
+        {
+          "id": "kk-134",
+          "name": "Creamy Latte",
+          "category": "Coffee",
+          "price": 42000,
+          "normalPrice": 42000,
+          "available": true,
+          "image": "/images/menus/kopken/Creamy Latte.jpg"
+        },
+        {
+          "id": "kk-135",
+          "name": "Oreo Latte",
+          "category": "Coffee",
+          "price": 48000,
+          "normalPrice": 48000,
+          "available": true,
+          "image": "/images/menus/kopken/Oreo Latte.jpg"
+        },
+        {
+          "id": "kk-136",
+          "name": "Kenangan Latte",
+          "category": "Coffee",
+          "price": 35000,
+          "normalPrice": 35000,
+          "available": true,
+          "image": "/images/menus/kopken/Kenangan Latte.jpg"
+        },
+        {
+          "id": "kk-137",
+          "name": "French Vanilla Latte",
+          "category": "Coffee",
+          "price": 42000,
+          "normalPrice": 42000,
+          "available": true,
+          "image": "/images/menus/kopken/French Vanilla Latte.jpg"
+        },
+        {
+          "id": "kk-138",
+          "name": "Mid-Autumn Hazelnut Latte",
+          "category": "Coffee",
+          "price": 42000,
+          "normalPrice": 42000,
+          "available": true,
+          "image": "/images/menus/kopken/Mid-Autumn Hazelnut Latte.jpg"
+        },
+        {
+          "id": "kk-139",
+          "name": "Caffe Mocha Latte",
+          "category": "Coffee",
+          "price": 42000,
+          "normalPrice": 42000,
+          "available": true,
+          "image": "/images/menus/kopken/Caffe Mocha Latte.jpg"
+        },
+        {
+          "id": "kk-140",
+          "name": "Slow Cooked Caramel Latte",
+          "category": "Coffee",
+          "price": 42000,
+          "normalPrice": 42000,
+          "available": true,
+          "image": "/images/menus/kopken/Slow Cooked Caramel Latte.jpg"
+        },
+        {
+          "id": "kk-141",
+          "name": "Iced Shaken Espresso",
+          "category": "Coffee",
+          "price": 36000,
+          "normalPrice": 36000,
+          "available": true,
+          "image": "/images/menus/kopken/Iced Shaken Espresso.jpg"
+        },
+        {
+          "id": "kk-142",
+          "name": "Uji Matcha Espresso",
+          "category": "Coffee",
+          "price": 46000,
+          "normalPrice": 46000,
+          "available": true,
+          "image": "/images/menus/kopken/Uji Matcha Espresso.jpg"
+        },
+        {
+          "id": "kk-143",
+          "name": "Piccolo",
+          "category": "Coffee",
+          "price": 31000,
+          "normalPrice": 31000,
+          "available": true,
+          "image": "/images/menus/kopken/Piccolo.jpg"
+        },
+        {
+          "id": "kk-144",
+          "name": "Velvet Cream Spanish Latte",
+          "category": "Coffee",
+          "price": 42000,
+          "normalPrice": 42000,
+          "available": true,
+          "image": "/images/menus/kopken/Velvet Cream Spanish Latte.jpg"
+        },
+        {
+          "id": "kk-145",
+          "name": "Butterscotch Sea Salt Melaka Latte",
+          "category": "Coffee",
+          "price": 44000,
+          "normalPrice": 44000,
+          "available": true,
+          "image": "/images/menus/kopken/Butterscotch Sea Salt Melaka Latte.png"
+        },
+        {
+          "id": "kk-146",
+          "name": "Golden Melaka Americano",
+          "category": "Coffee",
+          "price": 32000,
+          "normalPrice": 32000,
+          "available": true,
+          "image": "/images/menus/kopken/Golden Melaka Americano.jpg"
+        },
+        {
+          "id": "kk-147",
+          "name": "Royale Thai Tea",
+          "category": "Non Coffee",
+          "price": 39000,
+          "normalPrice": 39000,
+          "available": true,
+          "image": "/images/menus/kopken/Royale Thai Tea.jpg"
+        },
+        {
+          "id": "kk-148",
+          "name": "Chocolate Caramel Milk",
+          "category": "Non Coffee",
+          "price": 37000,
+          "normalPrice": 37000,
+          "available": true,
+          "image": "/images/menus/kopken/Chocolate Caramel Milk.jpg"
+        },
+        {
+          "id": "kk-149",
+          "name": "Teh Tarik",
+          "category": "Non Coffee",
+          "price": 35000,
+          "normalPrice": 35000,
+          "available": true,
+          "image": "/images/menus/kopken/Teh Tarik.jpg"
+        },
+        {
+          "id": "kk-150",
+          "name": "Oreo Blast",
+          "category": "Non Coffee",
+          "price": 41000,
+          "normalPrice": 41000,
+          "available": true,
+          "image": "/images/menus/kopken/Oreo Blast.jpg"
+        },
+        {
+          "id": "kk-151",
+          "name": "Classic Homemade Chocolate",
+          "category": "Non Coffee",
+          "price": 35000,
+          "normalPrice": 35000,
+          "available": true,
+          "image": "/images/menus/kopken/Classic Homemade Chocolate.jpg"
+        },
+        {
+          "id": "kk-152",
+          "name": "Lemon Blossom Tea",
+          "category": "Non Coffee",
+          "price": 42000,
+          "normalPrice": 42000,
+          "available": true,
+          "image": "/images/menus/kopken/Lemon Blossom Tea.jpg"
+        },
+        {
+          "id": "kk-153",
+          "name": "Raspberry Hibiscus Refresher",
+          "category": "Non Coffee",
+          "price": 42000,
+          "normalPrice": 42000,
+          "available": true,
+          "image": "/images/menus/kopken/Raspberry Hibiscus Refresher.jpg"
+        },
+        {
+          "id": "kk-154",
+          "name": "Dirty Blanc",
+          "category": "Mixologist Signature",
+          "price": 40000,
+          "normalPrice": 40000,
+          "available": true,
+          "image": "/images/menus/kopken/Dirty Blanc.jpg"
+        },
+        {
+          "id": "kk-155",
+          "name": "Espresso",
+          "category": "Espresso",
+          "price": 28000,
+          "normalPrice": 28000,
+          "available": true,
+          "image": "/images/menus/kopken/Espresso.jpg"
+        },
+        {
+          "id": "kk-156",
+          "name": "Con Panna",
+          "category": "Espresso",
+          "price": 40000,
+          "normalPrice": 40000,
+          "available": true,
+          "image": "/images/menus/kopken/Con Panna.jpg"
+        },
+        {
+          "id": "kk-157",
+          "name": "Caffe Strapazzato",
+          "category": "Espresso",
+          "price": 30000,
+          "normalPrice": 30000,
+          "available": true,
+          "image": "/images/menus/kopken/Caffe Strapazzato.jpg"
+        },
+        {
+          "id": "kk-158",
+          "name": "Happy Summer Days",
+          "category": "Craft Tea",
+          "price": 44000,
+          "normalPrice": 44000,
+          "available": true,
+          "image": "/images/menus/kopken/Happy Summer Days.jpg"
+        },
+        {
+          "id": "kk-159",
+          "name": "Island Cordial",
+          "category": "Craft Tea",
+          "price": 44000,
+          "normalPrice": 44000,
+          "available": true,
+          "image": "/images/menus/kopken/Island Cordial.jpg"
+        },
+        {
+          "id": "kk-160",
+          "name": "Red Ruby Skies",
+          "category": "Craft Tea",
+          "price": 44000,
+          "normalPrice": 44000,
+          "available": true,
+          "image": "/images/menus/kopken/Red Ruby Skies.jpg"
+        },
+        {
+          "id": "kk-161",
+          "name": "Calming Chamomile",
+          "category": "Craft Tea",
+          "price": 44000,
+          "normalPrice": 44000,
+          "available": true,
+          "image": "/images/menus/kopken/Calming Chamomile.jpg"
+        },
+        {
+          "id": "kk-162",
+          "name": "Drip Bag Coffee (Brewed)",
+          "category": "Manual Brew",
+          "price": 30000,
+          "normalPrice": 30000,
+          "available": true,
+          "image": "/images/menus/kopken/Drip Bag Coffee (Brewed).jpg"
+        },
+        {
+          "id": "kk-163",
+          "name": "Drip Bag Coffee (Sachet)",
+          "category": "Kenangan at Home",
+          "price": 15000,
+          "normalPrice": 15000,
+          "available": true,
+          "image": "/images/menus/kopken/Drip Bag Coffee (Sachet).jpg"
+        },
+        {
+          "id": "kk-164",
+          "name": "Playsonality Bottle",
+          "category": "Special Merchandise",
+          "price": 199000,
+          "normalPrice": 199000,
+          "available": true,
+          "image": "/images/menus/kopken/Playsonality Bottle.jpg"
+        },
+        {
+          "id": "kk-165",
+          "name": "Playsonality Grip Tumbler",
+          "category": "Special Merchandise",
+          "price": 179000,
+          "normalPrice": 179000,
+          "available": true,
+          "image": "/images/menus/kopken/Playsonality Grip Tumbler.jpg"
+        },
+        {
+          "id": "kk-166",
+          "name": "Playsonality Press Tumbler",
+          "category": "Special Merchandise",
+          "price": 159000,
+          "normalPrice": 159000,
+          "available": true,
+          "image": "/images/menus/kopken/Playsonality Press Tumbler.jpg"
+        },
+        {
+          "id": "kk-167",
+          "name": "ColorPop Twins Cup",
+          "category": "Special Merchandise",
+          "price": 169000,
+          "normalPrice": 169000,
+          "available": true,
+          "image": "/images/menus/kopken/ColorPop Twins Cup.jpg"
+        },
+        {
+          "id": "kk-168",
+          "name": "ColorPop Sip Tumbler",
+          "category": "Special Merchandise",
+          "price": 177650,
+          "normalPrice": 177650,
+          "available": true,
+          "image": "/images/menus/kopken/ColorPop Sip Tumbler.jpg"
+        },
+        {
+          "id": "kk-169",
+          "name": "Thai Tea Loaded",
+          "category": "Non Coffee",
+          "price": 29000,
+          "normalPrice": 29000,
+          "available": true,
+          "image": "/images/menus/kopken/Thai Tea Loaded.jpg"
+        },
+        {
+          "id": "kk-170",
+          "name": "Fresh Lemonade",
+          "category": "Non Coffee",
+          "price": 19000,
+          "normalPrice": 19000,
+          "available": true,
+          "image": "/images/menus/kopken/Fresh Lemonade.jpg"
+        },
+        {
+          "id": "kk-171",
+          "name": "Choco Caramel Frappe",
+          "category": "Kenangan Frappe",
+          "price": 28000,
+          "normalPrice": 28000,
+          "available": true,
+          "image": "/images/menus/kopken/Choco Caramel Frappe.jpg"
+        },
+        {
+          "id": "kk-172",
+          "name": "Matcha Kenangan Frappe",
+          "category": "Kenangan Frappe",
+          "price": 33000,
+          "normalPrice": 33000,
+          "available": true,
+          "image": "/images/menus/kopken/Matcha Kenangan Frappe.jpg"
+        },
+        {
+          "id": "kk-173",
+          "name": "Little Joy Collection",
+          "category": "Special Merchandise",
+          "price": 59000,
+          "normalPrice": 59000,
+          "available": true,
+          "image": "/images/menus/kopken/Little Joy Collection.jpg"
+        },
+        {
+          "id": "kk-174",
+          "name": "Tumbler Replacement Lid",
+          "category": "Special Merchandise",
+          "price": 59000,
+          "normalPrice": 59000,
+          "available": true,
+          "image": "/images/menus/kopken/Tumbler Replacement Lid.jpg"
+        },
+        {
+          "id": "kk-175",
+          "name": "Mocha Caramel",
+          "category": "Coffee",
+          "price": 26000,
+          "normalPrice": 26000,
+          "available": true,
+          "image": "/images/menus/kopken/Mocha Caramel.jpg"
+        },
+        {
+          "id": "kk-176",
+          "name": "Chocolate Choux Puff",
+          "category": "Food",
+          "price": 12000,
+          "normalPrice": 12000,
+          "available": true,
+          "image": "/images/menus/kopken/Chocolate Choux Puff.jpg"
+        },
+        {
+          "id": "kk-177",
+          "name": "Golden Sling Tumbler",
+          "category": "Special Merchandise",
+          "price": 219000,
+          "normalPrice": 219000,
+          "available": true,
+          "image": "/images/menus/kopken/Golden Sling Tumbler.jpg"
+        },
+        {
+          "id": "kk-178",
+          "name": "Sandwich Smoked Beef and Cheese",
+          "category": "Food",
+          "price": 25000,
+          "normalPrice": 25000,
+          "available": true,
+          "image": "/images/menus/kopken/Sandwich Smoked Beef and Cheese.jpg"
+        },
+        {
+          "id": "kk-179",
+          "name": "Gochu Macaroni Chicken",
+          "category": "Food",
+          "price": 26000,
+          "normalPrice": 26000,
+          "available": true,
+          "image": "/images/menus/kopken/Gochu Macaroni Chicken.jpg"
+        },
+        {
+          "id": "kk-180",
+          "name": "Rose Spaghetti Sausage",
+          "category": "Food",
+          "price": 26000,
+          "normalPrice": 26000,
+          "available": true,
+          "image": "/images/menus/kopken/Rose Spaghetti Sausage.jpg"
+        },
+        {
+          "id": "kk-181",
+          "name": "Thai Chicken Spaghetti",
+          "category": "Food",
+          "price": 26000,
+          "normalPrice": 26000,
+          "available": true,
+          "image": "/images/menus/kopken/Thai Chicken Spaghetti.jpg"
+        },
+        {
+          "id": "kk-182",
+          "name": "Spaghetti Tuna Aglio Olio",
+          "category": "Food",
+          "price": 28000,
+          "normalPrice": 28000,
+          "available": true,
+          "image": "/images/menus/kopken/Spaghetti Tuna Aglio Olio.jpg"
+        },
+        {
+          "id": "kk-183",
+          "name": "Vanilla Choux Puff",
+          "category": "Food",
+          "price": 16000,
+          "normalPrice": 16000,
+          "available": true,
+          "image": "/images/menus/kopken/Vanilla Choux Puff.jpg"
+        },
+        {
+          "id": "kk-184",
+          "name": "Strawberry Choux Puff",
+          "category": "Food",
+          "price": 16000,
+          "normalPrice": 16000,
+          "available": true,
+          "image": "/images/menus/kopken/Strawberry Choux Puff.jpg"
+        },
+        {
+          "id": "kk-185",
+          "name": "Pasta Mentai",
+          "category": "Food",
+          "price": 28000,
+          "normalPrice": 28000,
+          "available": true,
+          "image": "/images/menus/kopken/Pasta Mentai.jpg"
+        },
+        {
+          "id": "kk-186",
+          "name": "ColorPop Bubble Tumbler",
+          "category": "Special Merchandise",
+          "price": 169150,
+          "normalPrice": 169150,
+          "available": true,
+          "image": "/images/menus/kopken/ColorPop Bubble Tumbler.jpg"
+        },
+        {
+          "id": "kk-187",
+          "name": "BTS Tumbler",
+          "category": "Special Merchandise",
+          "price": 349500,
+          "normalPrice": 349500,
+          "available": true,
+          "image": "/images/menus/kopken/BTS Tumbler.jpg"
+        },
+        {
+          "id": "kk-188",
+          "name": "ColorPop Twins Tumbler",
+          "category": "Special Merchandise",
+          "price": 179000,
+          "normalPrice": 179000,
+          "available": true,
+          "image": "/images/menus/kopken/ColorPop Twins Tumbler.jpg"
+        },
+        {
+          "id": "kk-189",
+          "name": "Capybara",
+          "category": "Special Merchandise",
+          "price": 59000,
+          "normalPrice": 59000,
+          "available": true,
+          "image": "/images/menus/kopken/Capybara.jpg"
+        },
+        {
+          "id": "kk-190",
+          "name": "Bluebericano",
+          "category": "Baru!",
+          "price": 19000,
+          "normalPrice": 19000,
+          "available": true,
+          "image": "/images/menus/kopken/Bluebericano.jpg"
+        },
+        {
+          "id": "kk-191",
+          "name": "Strawbericano",
+          "category": "Baru!",
+          "price": 19000,
+          "normalPrice": 19000,
+          "available": true,
+          "image": "/images/menus/kopken/Strawbericano.jpg"
+        },
+        {
+          "id": "kk-192",
+          "name": "ColorPop Bottle",
+          "category": "Special Merchandise",
+          "price": 143650,
+          "normalPrice": 143650,
+          "available": true,
+          "image": "/images/menus/kopken/ColorPop Bottle.jpg"
+        },
+        {
+          "id": "kk-193",
+          "name": "Merlion Blue",
+          "category": "Special Merchandise",
+          "price": 143650,
+          "normalPrice": 143650,
+          "available": true,
+          "image": "/images/menus/kopken/Merlion Blue.jpg"
+        },
+        {
+          "id": "kk-194",
+          "name": "Unbreakable Momo Bottle",
+          "category": "Special Merchandise",
+          "price": 143650,
+          "normalPrice": 143650,
+          "available": true,
+          "image": "/images/menus/kopken/Unbreakable Momo Bottle.jpg"
+        },
+        {
+          "id": "kk-195",
+          "name": "Foldable Totebag",
+          "category": "Special Merchandise",
+          "price": 80000,
+          "normalPrice": 80000,
+          "available": true,
+          "image": "/images/menus/kopken/Foldable Totebag.jpg"
+        },
+        {
+          "id": "kk-196",
+          "name": "Bling It On Tumbler",
+          "category": "Special Merchandise",
+          "price": 169150,
+          "normalPrice": 169150,
+          "available": true,
+          "image": "/images/menus/kopken/Bling It On Tumbler.jpg"
+        },
+        {
+          "id": "kk-197",
+          "name": "Bling It On Handle Tumbler",
+          "category": "Special Merchandise",
+          "price": 152150,
+          "normalPrice": 152150,
+          "available": true,
+          "image": "/images/menus/kopken/Bling It On Handle Tumbler.jpg"
+        },
+        {
+          "id": "kk-198",
+          "name": "Bundle Everyday Collection + Lid Tumbler",
+          "category": "Promo & Combo",
+          "price": 228000,
+          "normalPrice": 228000,
+          "available": true,
+          "image": "/images/menus/kopken/Bundle Everyday Collection + Lid Tumbler.jpg"
+        },
+        {
+          "id": "kk-199",
+          "name": "Salt Bread Abon",
+          "category": "Food",
+          "price": 16000,
+          "normalPrice": 16000,
+          "available": true,
+          "image": "/images/menus/kopken/Salt Bread Abon.jpg"
+        },
+        {
+          "id": "kk-200",
+          "name": "Rumah Bumi Phone Strap",
+          "category": "Special Merchandise",
+          "price": 38250,
+          "normalPrice": 38250,
+          "available": true,
+          "image": "/images/menus/kopken/Rumah Bumi Phone Strap.jpg"
+        },
+        {
+          "id": "kk-201",
+          "name": "Korean Banana Latte",
+          "category": "Coffee",
+          "price": 23000,
+          "normalPrice": 23000,
+          "available": true,
+          "image": "/images/menus/kopken/Korean Banana Latte.jpg"
+        },
+        {
+          "id": "kk-202",
+          "name": "Banana Americano",
+          "category": "Coffee",
+          "price": 19000,
+          "normalPrice": 19000,
+          "available": true,
+          "image": "/images/menus/kopken/Banana Americano.jpg"
+        },
+        {
+          "id": "kk-203",
+          "name": "Banana Choco",
+          "category": "Non Coffee",
+          "price": 24000,
+          "normalPrice": 24000,
+          "available": true,
+          "image": "/images/menus/kopken/Banana Choco.jpg"
+        },
+        {
+          "id": "kk-204",
+          "name": "Donut Almond",
+          "category": "Food",
+          "price": 17000,
+          "normalPrice": 17000,
+          "available": true,
+          "image": "/images/menus/kopken/Donut Almond.jpg"
+        },
+        {
+          "id": "kk-205",
+          "name": "Join the Dark Side Cookie",
+          "category": "Food",
+          "price": 25000,
+          "normalPrice": 25000,
+          "available": true,
+          "image": "/images/menus/kopken/Join the Dark Side Cookie.jpg"
+        },
+        {
+          "id": "kk-206",
+          "name": "Boneless Chicken Truffle Mushroom",
+          "category": "Fried Chicken Kenangan",
+          "price": 22000,
+          "normalPrice": 22000,
+          "available": true,
+          "image": "/images/menus/kopken/Boneless Chicken Truffle Mushroom.jpg"
+        },
+        {
+          "id": "kk-207",
+          "name": "Chicken Spaghetti Truffle Mushroom",
+          "category": "Fried Chicken Kenangan",
+          "price": 17000,
+          "normalPrice": 17000,
+          "available": true,
+          "image": "/images/menus/kopken/Chicken Spaghetti Truffle Mushroom.jpg"
+        },
+        {
+          "id": "kk-208",
+          "name": "Chicken Burger Truffle Mushroom Sauce",
+          "category": "Fried Chicken Kenangan",
+          "price": 18000,
+          "normalPrice": 18000,
+          "available": true,
+          "image": "/images/menus/kopken/Chicken Burger Truffle Mushroom Sauce.jpg"
+        },
+        {
+          "id": "kk-209",
+          "name": "Mini Bungeoppang Coklat",
+          "category": "Fried Chicken Kenangan",
+          "price": 11000,
+          "normalPrice": 11000,
+          "available": true,
+          "image": "/images/menus/kopken/Mini Bungeoppang Coklat.jpg"
+        },
+        {
+          "id": "kk-210",
+          "name": "Mini Bungeoppang Keju",
+          "category": "Fried Chicken Kenangan",
+          "price": 11000,
+          "normalPrice": 11000,
+          "available": true,
+          "image": "/images/menus/kopken/Mini Bungeoppang Keju.jpg"
+        },
+        {
+          "id": "kk-211",
+          "name": "Mini Bungeoppang Kacang Merah",
+          "category": "Fried Chicken Kenangan",
+          "price": 11000,
+          "normalPrice": 11000,
+          "available": true,
+          "image": "/images/menus/kopken/Mini Bungeoppang Kacang Merah.jpg"
+        },
+        {
+          "id": "kk-212",
+          "name": "Mie Judes Kremes",
+          "category": "Fried Chicken Kenangan",
+          "price": 10500,
+          "normalPrice": 10500,
+          "available": true,
+          "image": "/images/menus/kopken/Mie Judes Kremes.jpg"
+        },
+        {
+          "id": "kk-213",
+          "name": "Chicken Ring Nugget",
+          "category": "Fried Chicken Kenangan",
+          "price": 10000,
+          "normalPrice": 10000,
+          "available": true,
+          "image": "/images/menus/kopken/Chicken Ring Nugget.jpg"
+        },
+        {
+          "id": "kk-214",
+          "name": "Saudi Spicy Kenangan Fried Chicken",
+          "category": "Fried Chicken Kenangan",
+          "price": 11500,
+          "normalPrice": 11500,
+          "available": true,
+          "image": "/images/menus/kopken/Saudi Spicy Kenangan Fried Chicken.jpg"
+        },
+        {
+          "id": "kk-215",
+          "name": "Satu Kenangan Fried Chicken",
+          "category": "Fried Chicken Kenangan",
+          "price": 9500,
+          "normalPrice": 9500,
+          "available": true,
+          "image": "/images/menus/kopken/Satu Kenangan Fried Chicken.jpg"
+        },
+        {
+          "id": "kk-216",
+          "name": "Chicken Nugget",
+          "category": "Fried Chicken Kenangan",
+          "price": 8000,
+          "normalPrice": 8000,
+          "available": true,
+          "image": "/images/menus/kopken/Chicken Nugget.jpg"
+        },
+        {
+          "id": "kk-217",
+          "name": "Spaghetti Imut",
+          "category": "Fried Chicken Kenangan",
+          "price": 11000,
+          "normalPrice": 11000,
+          "available": true,
+          "image": "/images/menus/kopken/Spaghetti Imut.jpg"
+        },
+        {
+          "id": "kk-218",
+          "name": "French Fries",
+          "category": "Fried Chicken Kenangan",
+          "price": 12000,
+          "normalPrice": 12000,
+          "available": true,
+          "image": "/images/menus/kopken/French Fries.jpg"
+        },
+        {
+          "id": "kk-219",
+          "name": "Nasi",
+          "category": "Fried Chicken Kenangan",
+          "price": 5000,
+          "normalPrice": 5000,
+          "available": true,
+          "image": "/images/menus/kopken/Nasi.jpg"
+        },
+        {
+          "id": "kk-220",
+          "name": "Additional",
+          "category": "Fried Chicken Kenangan",
+          "price": 3000,
+          "normalPrice": 3000,
+          "available": true,
+          "image": "/images/menus/kopken/Additional.jpg"
+        },
+        {
+          "id": "kk-221",
+          "name": "Paket Ayam-ayaman Spicy (Kecil)",
+          "category": "Fried Chicken Kenangan",
+          "price": 16000,
+          "normalPrice": 16000,
+          "available": true,
+          "image": "/images/menus/kopken/Paket Ayam-ayaman Spicy (Kecil).jpg"
+        },
+        {
+          "id": "kk-222",
+          "name": "Paket Judes Spicy (Kecil)",
+          "category": "Fried Chicken Kenangan",
+          "price": 18500,
+          "normalPrice": 18500,
+          "available": true,
+          "image": "/images/menus/kopken/Paket Judes Spicy (Kecil).jpg"
+        },
+        {
+          "id": "kk-223",
+          "name": "ColorPop Cup",
+          "category": "Special Merchandise",
+          "price": 109650,
+          "normalPrice": 109650,
+          "available": true,
+          "image": "/images/menus/kopken/ColorPop Cup.jpg"
+        }
+      ]
+    },
+    {
+      "id": "tomoro",
+      "name": "Tomoro",
+      "initial": "TM",
+      "tagline": "Oat latte, aren latte & seri kopi modern",
+      "coverImage": "/images/brands/tomoro.jpg",
+      "status": "ok",
+      "statusLabel": "Ready Order",
+      "theme": {
+        "from": "#f7b53d",
+        "to": "#e58a0b",
+        "ink": "#2a1a00"
+      },
+      "outlets": [
+        {
+          "id": "tm-bsd",
+          "name": "Outlet BSD"
+        },
+        {
+          "id": "tm-alsut",
+          "name": "Outlet Alam Sutera"
+        },
+        {
+          "id": "tm-gading",
+          "name": "Outlet Gading Serpong"
+        }
+      ],
+      "menus": [
+        {
+          "id": "tm-001",
+          "name": "Pistachio Matcha Latte",
+          "category": "PISTACHIO SERIES",
+          "price": 29000,
+          "normalPrice": 29000,
+          "available": true,
+          "image": "/images/menus/tomoro/Pistachio Matcha Latte.png"
+        },
+        {
+          "id": "tm-002",
+          "name": "Pistachio Latte",
+          "category": "PISTACHIO SERIES",
+          "price": 26000,
+          "normalPrice": 26000,
+          "available": true,
+          "image": "/images/menus/tomoro/Pistachio Latte.png"
+        },
+        {
+          "id": "tm-003",
+          "name": "Triple Dubai Pistachio Chocolate",
+          "category": "PISTACHIO SERIES",
+          "price": 32000,
+          "normalPrice": 32000,
+          "available": true,
+          "image": "/images/menus/tomoro/Triple Dubai Pistachio Chocolate.png"
+        },
+        {
+          "id": "tm-004",
+          "name": "Triple Pistachio Latte",
+          "category": "PISTACHIO SERIES",
+          "price": 29000,
+          "normalPrice": 29000,
+          "available": true,
+          "image": "/images/menus/tomoro/Triple Pistachio Latte.png"
+        },
+        {
+          "id": "tm-005",
+          "name": "Triple Pistachio Matcha",
+          "category": "PISTACHIO SERIES",
+          "price": 32000,
+          "normalPrice": 32000,
+          "available": true,
+          "image": "/images/menus/tomoro/Triple Pistachio Matcha.png"
+        },
+        {
+          "id": "tm-006",
+          "name": "E-money Keychain",
+          "category": "PISTACHIO SERIES",
+          "price": 129000,
+          "normalPrice": 129000,
+          "available": true,
+          "image": "/images/menus/tomoro/E-money Keychain.png"
+        },
+        {
+          "id": "tm-007",
+          "name": "Mocha Mont Blanc",
+          "category": "MONT BLANC SERIES",
+          "price": 28000,
+          "normalPrice": 28000,
+          "available": true,
+          "image": "/images/menus/tomoro/Mocha Mont Blanc.png"
+        },
+        {
+          "id": "tm-008",
+          "name": "Choco Mont Blanc",
+          "category": "MONT BLANC SERIES",
+          "price": 29000,
+          "normalPrice": 29000,
+          "available": true,
+          "image": "/images/menus/tomoro/Choco Mont Blanc.png"
+        },
+        {
+          "id": "tm-009",
+          "name": "Master S.O.E - Americano",
+          "category": "MASTER S.O.E SERIES",
+          "price": 28000,
+          "normalPrice": 28000,
+          "available": true,
+          "image": "/images/menus/tomoro/Master S.O.E - Americano.png"
+        },
+        {
+          "id": "tm-010",
+          "name": "Master S.O.E - Latte",
+          "category": "MASTER S.O.E SERIES",
+          "price": 30000,
+          "normalPrice": 30000,
+          "available": true,
+          "image": "/images/menus/tomoro/Master S.O.E - Latte.png"
+        },
+        {
+          "id": "tm-011",
+          "name": "Master S.O.E - Breve Latte",
+          "category": "MASTER S.O.E SERIES",
+          "price": 35000,
+          "normalPrice": 35000,
+          "available": true,
+          "image": "/images/menus/tomoro/Master S.O.E - Breve Latte.png"
+        },
+        {
+          "id": "tm-012",
+          "name": "TOMORO Aren Latte",
+          "category": "TOMORO SIGNATURE",
+          "price": 21000,
+          "normalPrice": 21000,
+          "available": true,
+          "image": "/images/menus/tomoro/TOMORO Aren Latte.png"
+        },
+        {
+          "id": "tm-013",
+          "name": "Matcha Latte",
+          "category": "TOMORO SIGNATURE",
+          "price": 27000,
+          "normalPrice": 27000,
+          "available": true,
+          "image": "/images/menus/tomoro/Matcha Latte.png"
+        },
+        {
+          "id": "tm-014",
+          "name": "Caffe Latte",
+          "category": "TOMORO SIGNATURE",
+          "price": 24000,
+          "normalPrice": 24000,
+          "available": true,
+          "image": "/images/menus/tomoro/Caffe Latte.png"
+        },
+        {
+          "id": "tm-015",
+          "name": "Caffe Americano",
+          "category": "BLACK COFFEE",
+          "price": 18000,
+          "normalPrice": 18000,
+          "available": true,
+          "image": "/images/menus/tomoro/Caffe Americano.jpg"
+        },
+        {
+          "id": "tm-016",
+          "name": "Strawberry Americano",
+          "category": "BLACK COFFEE",
+          "price": 19000,
+          "normalPrice": 19000,
+          "available": true,
+          "image": "/images/menus/tomoro/Strawberry Americano.png"
+        },
+        {
+          "id": "tm-017",
+          "name": "Peach Americano",
+          "category": "BLACK COFFEE",
+          "price": 19000,
+          "normalPrice": 19000,
+          "available": true,
+          "image": "/images/menus/tomoro/Peach Americano.png"
+        },
+        {
+          "id": "tm-018",
+          "name": "Kopi Susu Aren",
+          "category": "MILK BASED COFFEE",
+          "price": 18000,
+          "normalPrice": 18000,
+          "available": true,
+          "image": "/images/menus/tomoro/Kopi Susu Aren.png"
+        },
+        {
+          "id": "tm-019",
+          "name": "TOMORO Coconut Latte",
+          "category": "MILK BASED COFFEE",
+          "price": 23000,
+          "normalPrice": 23000,
+          "available": true,
+          "image": "/images/menus/tomoro/TOMORO Coconut Latte.png"
+        },
+        {
+          "id": "tm-020",
+          "name": "TOMORO Oat Latte",
+          "category": "MILK BASED COFFEE",
+          "price": 24000,
+          "normalPrice": 24000,
+          "available": true,
+          "image": "/images/menus/tomoro/TOMORO Oat Latte.png"
+        },
+        {
+          "id": "tm-021",
+          "name": "Caramel Macchiato",
+          "category": "MILK BASED COFFEE",
+          "price": 26000,
+          "normalPrice": 26000,
+          "available": true,
+          "image": "/images/menus/tomoro/Caramel Macchiato.png"
+        },
+        {
+          "id": "tm-022",
+          "name": "Caramel Macchiato Salted Cloud",
+          "category": "MILK BASED COFFEE",
+          "price": 29000,
+          "normalPrice": 29000,
+          "available": true,
+          "image": "/images/menus/tomoro/Caramel Macchiato Salted Cloud.png"
+        },
+        {
+          "id": "tm-023",
+          "name": "Caramel Cheese Latte",
+          "category": "MILK BASED COFFEE",
+          "price": 26000,
+          "normalPrice": 26000,
+          "available": true,
+          "image": "/images/menus/tomoro/Caramel Cheese Latte.png"
+        },
+        {
+          "id": "tm-024",
+          "name": "Cappuccino",
+          "category": "MILK BASED COFFEE",
+          "price": 24000,
+          "normalPrice": 24000,
+          "available": true,
+          "image": "/images/menus/tomoro/Cappuccino.png"
+        },
+        {
+          "id": "tm-025",
+          "name": "Caffe Mocha",
+          "category": "MILK BASED COFFEE",
+          "price": 25000,
+          "normalPrice": 25000,
+          "available": true,
+          "image": "/images/menus/tomoro/Caffe Mocha.png"
+        },
+        {
+          "id": "tm-026",
+          "name": "Breve Latte",
+          "category": "MILK BASED COFFEE",
+          "price": 30000,
+          "normalPrice": 30000,
+          "available": true,
+          "image": "/images/menus/tomoro/Breve Latte.png"
+        },
+        {
+          "id": "tm-027",
+          "name": "Spanish Latte",
+          "category": "MILK BASED COFFEE",
+          "price": 25000,
+          "normalPrice": 25000,
+          "available": true,
+          "image": "/images/menus/tomoro/Spanish Latte.png"
+        },
+        {
+          "id": "tm-028",
+          "name": "Spanish Aren Latte",
+          "category": "MILK BASED COFFEE",
+          "price": 28000,
+          "normalPrice": 28000,
+          "available": true,
+          "image": "/images/menus/tomoro/Spanish Aren Latte.png"
+        },
+        {
+          "id": "tm-029",
+          "name": "Coconut Aren Latte",
+          "category": "MILK BASED COFFEE",
+          "price": 25000,
+          "normalPrice": 25000,
+          "available": true,
+          "image": "/images/menus/tomoro/Coconut Aren Latte.png"
+        },
+        {
+          "id": "tm-030",
+          "name": "Cheese Cloud Latte",
+          "category": "MILK BASED COFFEE",
+          "price": 26000,
+          "normalPrice": 26000,
+          "available": true,
+          "image": "/images/menus/tomoro/Cheese Cloud Latte.png"
+        },
+        {
+          "id": "tm-031",
+          "name": "Matcha Oat Latte",
+          "category": "FLAVOURED DRINKS",
+          "price": 30000,
+          "normalPrice": 30000,
+          "available": true,
+          "image": "/images/menus/tomoro/Matcha Oat Latte.png"
+        },
+        {
+          "id": "tm-032",
+          "name": "Matcha Salted Cloud",
+          "category": "FLAVOURED DRINKS",
+          "price": 30000,
+          "normalPrice": 30000,
+          "available": true,
+          "image": "/images/menus/tomoro/Matcha Salted Cloud.png"
+        },
+        {
+          "id": "tm-033",
+          "name": "Matcha Strawberry Latte",
+          "category": "FLAVOURED DRINKS",
+          "price": 30000,
+          "normalPrice": 30000,
+          "available": true,
+          "image": "/images/menus/tomoro/Matcha Strawberry Latte.png"
+        },
+        {
+          "id": "tm-034",
+          "name": "Matcha Jasmine Milk Tea",
+          "category": "FLAVOURED DRINKS",
+          "price": 23000,
+          "normalPrice": 23000,
+          "available": true,
+          "image": "/images/menus/tomoro/Matcha Jasmine Milk Tea.png"
+        },
+        {
+          "id": "tm-035",
+          "name": "Chocolate Signature",
+          "category": "FLAVOURED DRINKS",
+          "price": 24000,
+          "normalPrice": 24000,
+          "available": true,
+          "image": "/images/menus/tomoro/Chocolate Signature.png"
+        },
+        {
+          "id": "tm-036",
+          "name": "Chocolate Oat Latte",
+          "category": "FLAVOURED DRINKS",
+          "price": 27000,
+          "normalPrice": 27000,
+          "available": true,
+          "image": "/images/menus/tomoro/Chocolate Oat Latte.png"
+        },
+        {
+          "id": "tm-037",
+          "name": "Chocolate Cheese Cloud",
+          "category": "FLAVOURED DRINKS",
+          "price": 27000,
+          "normalPrice": 27000,
+          "available": true,
+          "image": "/images/menus/tomoro/Chocolate Cheese Cloud.png"
+        },
+        {
+          "id": "tm-038",
+          "name": "Chocolate Salted Cloud",
+          "category": "FLAVOURED DRINKS",
+          "price": 27000,
+          "normalPrice": 27000,
+          "available": true,
+          "image": "/images/menus/tomoro/Chocolate Salted Cloud.png"
+        },
+        {
+          "id": "tm-039",
+          "name": "Chocolate Frappe",
+          "category": "FLAVOURED DRINKS",
+          "price": 27000,
+          "normalPrice": 27000,
+          "available": true,
+          "image": "/images/menus/tomoro/Chocolate Frappe.png"
+        },
+        {
+          "id": "tm-040",
+          "name": "Peach Jasmine Tea",
+          "category": "TEA SERIES",
+          "price": 19000,
+          "normalPrice": 19000,
+          "available": true,
+          "image": "/images/menus/tomoro/Peach Jasmine Tea.png"
+        },
+        {
+          "id": "tm-041",
+          "name": "Strawberry Jasmine Tea",
+          "category": "TEA SERIES",
+          "price": 19000,
+          "normalPrice": 19000,
+          "available": true,
+          "image": "/images/menus/tomoro/Strawberry Jasmine Tea.png"
+        },
+        {
+          "id": "tm-042",
+          "name": "Hojicha Oat Latte",
+          "category": "TEA SERIES",
+          "price": 30000,
+          "normalPrice": 30000,
+          "available": true,
+          "image": "/images/menus/tomoro/Hojicha Oat Latte.png"
+        },
+        {
+          "id": "tm-043",
+          "name": "Peach Oolong Milk Tea",
+          "category": "TEA SERIES",
+          "price": 19000,
+          "normalPrice": 19000,
+          "available": true,
+          "image": "/images/menus/tomoro/Peach Oolong Milk Tea.png"
+        },
+        {
+          "id": "tm-044",
+          "name": "Strawberry Jasmine Smoothie",
+          "category": "FRAPPE",
+          "price": 19000,
+          "normalPrice": 19000,
+          "available": true,
+          "image": "/images/menus/tomoro/Strawberry Jasmine Smoothie.png"
+        },
+        {
+          "id": "tm-045",
+          "name": "Peach Coconut Frappe",
+          "category": "FRAPPE",
+          "price": 19000,
+          "normalPrice": 19000,
+          "available": true,
+          "image": "/images/menus/tomoro/Peach Coconut Frappe.png"
+        },
+        {
+          "id": "tm-046",
+          "name": "Matcha Frappe",
+          "category": "FRAPPE",
+          "price": 27000,
+          "normalPrice": 27000,
+          "available": true,
+          "image": "/images/menus/tomoro/Matcha Frappe.png"
+        },
+        {
+          "id": "tm-047",
+          "name": "1L TOMORO Aren Latte",
+          "category": "1L BOTTLE",
+          "price": 90000,
+          "normalPrice": 90000,
+          "available": true,
+          "image": "/images/menus/tomoro/1L TOMORO Aren Latte.png"
+        },
+        {
+          "id": "tm-048",
+          "name": "1L Chocolate",
+          "category": "1L BOTTLE",
+          "price": 90000,
+          "normalPrice": 90000,
+          "available": true,
+          "image": "/images/menus/tomoro/1L Chocolate.png"
+        },
+        {
+          "id": "tm-049",
+          "name": "1L Kopi Susu Aren",
+          "category": "1L BOTTLE",
+          "price": 75000,
+          "normalPrice": 75000,
+          "available": true,
+          "image": "/images/menus/tomoro/1L Kopi Susu Aren.png"
+        },
+        {
+          "id": "tm-050",
+          "name": "1L Matcha Latte",
+          "category": "1L BOTTLE",
+          "price": 100000,
+          "normalPrice": 100000,
+          "available": true,
+          "image": "/images/menus/tomoro/1L Matcha Latte.png"
+        },
+        {
+          "id": "tm-051",
+          "name": "Egg Tart",
+          "category": "FOOD",
+          "price": 23000,
+          "normalPrice": 23000,
+          "available": true,
+          "image": "/images/menus/tomoro/Egg Tart.png"
+        },
+        {
+          "id": "tm-052",
+          "name": "Butter Croissant",
+          "category": "FOOD",
+          "price": 16000,
+          "normalPrice": 16000,
+          "available": true,
+          "image": "/images/menus/tomoro/Butter Croissant.png"
+        },
+        {
+          "id": "tm-053",
+          "name": "Choco Danish",
+          "category": "FOOD",
+          "price": 18000,
+          "normalPrice": 18000,
+          "available": true,
+          "image": "/images/menus/tomoro/Choco Danish.png"
+        },
+        {
+          "id": "tm-054",
+          "name": "Cinnamon Roll",
+          "category": "FOOD",
+          "price": 20000,
+          "normalPrice": 20000,
+          "available": true,
+          "image": "/images/menus/tomoro/Cinnamon Roll.png"
+        },
+        {
+          "id": "tm-055",
+          "name": "Cheese Danish",
+          "category": "FOOD",
+          "price": 18000,
+          "normalPrice": 18000,
+          "available": true,
+          "image": "/images/menus/tomoro/Cheese Danish.png"
+        },
+        {
+          "id": "tm-056",
+          "name": "Cheese Bagel",
+          "category": "FOOD",
+          "price": 22000,
+          "normalPrice": 22000,
+          "available": true,
+          "image": "/images/menus/tomoro/Cheese Bagel.png"
+        },
+        {
+          "id": "tm-057",
+          "name": "Blueberry & Cheese Sourdough",
+          "category": "FOOD",
+          "price": 22000,
+          "normalPrice": 22000,
+          "available": true,
+          "image": "/images/menus/tomoro/Blueberry & Cheese Sourdough.png"
+        },
+        {
+          "id": "tm-058",
+          "name": "Cheese Pizza Baguette",
+          "category": "FOOD",
+          "price": 22000,
+          "normalPrice": 22000,
+          "available": true,
+          "image": "/images/menus/tomoro/Cheese Pizza Baguette.png"
+        },
+        {
+          "id": "tm-059",
+          "name": "Beef Pizza Baguette",
+          "category": "FOOD",
+          "price": 24000,
+          "normalPrice": 24000,
+          "available": true,
+          "image": "/images/menus/tomoro/Beef Pizza Baguette.png"
+        },
+        {
+          "id": "tm-060",
+          "name": "Cheesy Beef Panini",
+          "category": "FOOD",
+          "price": 26000,
+          "normalPrice": 26000,
+          "available": true,
+          "image": "/images/menus/tomoro/Cheesy Beef Panini.png"
+        },
+        {
+          "id": "tm-061",
+          "name": "Beef Omelette Sandwich",
+          "category": "FOOD",
+          "price": 26000,
+          "normalPrice": 26000,
+          "available": true,
+          "image": "/images/menus/tomoro/Beef Omelette Sandwich.png"
+        },
+        {
+          "id": "tm-062",
+          "name": "Smoked Chicken Onion Sandwich",
+          "category": "FOOD",
+          "price": 26000,
+          "normalPrice": 26000,
+          "available": true,
+          "image": "/images/menus/tomoro/Smoked Chicken Onion Sandwich.png"
+        },
+        {
+          "id": "tm-063",
+          "name": "Banana Muffin",
+          "category": "FOOD",
+          "price": 22000,
+          "normalPrice": 22000,
+          "available": true,
+          "image": "/images/menus/tomoro/Banana Muffin.png"
+        },
+        {
+          "id": "tm-064",
+          "name": "Choco Muffin",
+          "category": "FOOD",
+          "price": 22000,
+          "normalPrice": 22000,
+          "available": true,
+          "image": "/images/menus/tomoro/Choco Muffin.png"
+        },
+        {
+          "id": "tm-065",
+          "name": "Matcha Raspberry Bagel",
+          "category": "FOOD",
+          "price": 24000,
+          "normalPrice": 24000,
+          "available": true,
+          "image": "/images/menus/tomoro/Matcha Raspberry Bagel.png"
+        },
+        {
+          "id": "tm-066",
+          "name": "Matcha Eclair",
+          "category": "FOOD",
+          "price": 22000,
+          "normalPrice": 22000,
+          "available": true,
+          "image": "/images/menus/tomoro/Matcha Eclair.png"
+        }
+      ]
+    },
+    {
+      "id": "fore",
+      "name": "Fore",
+      "initial": "FR",
+      "tagline": "Aren latte, pandan latte & minuman segar",
+      "coverImage": "/images/brands/fore.jpg",
+      "status": "ok",
+      "statusLabel": "Ready Order",
+      "theme": {
+        "from": "#4d9468",
+        "to": "#1f5a3a",
+        "ink": "#ffffff"
+      },
+      "outlets": [
+        {
+          "id": "fr-bsd",
+          "name": "Outlet BSD City"
+        },
+        {
+          "id": "fr-alsut",
+          "name": "Outlet Alam Sutera"
+        },
+        {
+          "id": "fr-gading",
+          "name": "Outlet Gading Serpong"
+        }
+      ],
+      "menus": [
+        {
+          "id": "fr-001",
+          "name": "Berry Choco Cheese",
+          "category": "Cheesy Blast",
+          "price": 33000,
+          "normalPrice": 33000,
+          "available": true,
+          "image": "/images/menus/fore/Berry Choco Cheese.jpg"
+        },
+        {
+          "id": "fr-002",
+          "name": "Cheese Macchiato",
+          "category": "Cheesy Blast",
+          "price": 31000,
+          "normalPrice": 31000,
+          "available": true,
+          "image": "/images/menus/fore/Cheese Macchiato.jpg"
+        },
+        {
+          "id": "fr-003",
+          "name": "Salted Spanish Latte",
+          "category": "Favorite Choice",
+          "price": 27000,
+          "normalPrice": 27000,
+          "available": true,
+          "image": "/images/menus/fore/Salted Spanish Latte.jpg"
+        },
+        {
+          "id": "fr-004",
+          "name": "Sunrise Mont-Black",
+          "category": "Favorite Choice",
+          "price": 29000,
+          "normalPrice": 29000,
+          "available": true,
+          "image": "/images/menus/fore/Sunrise Mont-Black.jpg"
+        },
+        {
+          "id": "fr-005",
+          "name": "Starrycano",
+          "category": "Favorite Choice",
+          "price": 29000,
+          "normalPrice": 29000,
+          "available": true,
+          "image": "/images/menus/fore/Starrycano.jpg"
+        },
+        {
+          "id": "fr-006",
+          "name": "Kopi Dari Tani",
+          "category": "Fore Signature",
+          "price": 25000,
+          "normalPrice": 25000,
+          "available": true,
+          "image": "/images/menus/fore/Kopi Dari Tani.jpg"
+        },
+        {
+          "id": "fr-007",
+          "name": "Butterscotch Sea Salt Latte",
+          "category": "Fore Signature",
+          "price": 33000,
+          "normalPrice": 33000,
+          "available": true,
+          "image": "/images/menus/fore/Butterscotch Sea Salt Latte.jpg"
+        },
+        {
+          "id": "fr-008",
+          "name": "Buttercream Latte",
+          "category": "Fore Signature",
+          "price": 33000,
+          "normalPrice": 33000,
+          "available": true,
+          "image": "/images/menus/fore/Buttercream Latte.jpg"
+        },
+        {
+          "id": "fr-009",
+          "name": "Aren Latte",
+          "category": "Fore Signature",
+          "price": 29000,
+          "normalPrice": 29000,
+          "available": true,
+          "image": "/images/menus/fore/Aren Latte.jpg"
+        },
+        {
+          "id": "fr-010",
+          "name": "Pandan Latte",
+          "category": "Fore Signature",
+          "price": 29000,
+          "normalPrice": 29000,
+          "available": true,
+          "image": "/images/menus/fore/Pandan Latte.jpg"
+        },
+        {
+          "id": "fr-011",
+          "name": "Dirty Matchapresso",
+          "category": "Coffee",
+          "price": 31000,
+          "normalPrice": 31000,
+          "available": true,
+          "image": "/images/menus/fore/Dirty Matchapresso.jpg"
+        },
+        {
+          "id": "fr-012",
+          "name": "Malty Latte",
+          "category": "Coffee",
+          "price": 27000,
+          "normalPrice": 27000,
+          "available": true,
+          "image": "/images/menus/fore/Malty Latte.jpg"
+        },
+        {
+          "id": "fr-013",
+          "name": "Bumi Latte",
+          "category": "Coffee",
+          "price": 25000,
+          "normalPrice": 25000,
+          "available": true,
+          "image": "/images/menus/fore/Bumi Latte.jpg"
+        },
+        {
+          "id": "fr-014",
+          "name": "Cappuccino",
+          "category": "Coffee",
+          "price": 29000,
+          "normalPrice": 29000,
+          "available": true,
+          "image": "/images/menus/fore/Cappuccino.jpg"
+        },
+        {
+          "id": "fr-015",
+          "name": "Double Iced Shaken Latte",
+          "category": "Coffee",
+          "price": 33000,
+          "normalPrice": 33000,
+          "available": true,
+          "image": "/images/menus/fore/Double Iced Shaken Latte.jpg"
+        },
+        {
+          "id": "fr-016",
+          "name": "Café Latte",
+          "category": "Coffee",
+          "price": 29000,
+          "normalPrice": 29000,
+          "available": true,
+          "image": "/images/menus/fore/Café Latte.jpg"
+        },
+        {
+          "id": "fr-017",
+          "name": "Nutty Oat Latte",
+          "category": "Coffee",
+          "price": 39000,
+          "normalPrice": 39000,
+          "available": true,
+          "image": "/images/menus/fore/Nutty Oat Latte.jpg"
+        },
+        {
+          "id": "fr-018",
+          "name": "Buttercream Tiramisu Latte",
+          "category": "Coffee",
+          "price": 34000,
+          "normalPrice": 34000,
+          "available": true,
+          "image": "/images/menus/fore/Buttercream Tiramisu Latte.jpg"
+        },
+        {
+          "id": "fr-019",
+          "name": "Espresso",
+          "category": "Coffee",
+          "price": 21000,
+          "normalPrice": 21000,
+          "available": true,
+          "image": "/images/menus/fore/Espresso.jpg"
+        },
+        {
+          "id": "fr-020",
+          "name": "Caramel Praline Macchiato",
+          "category": "Coffee",
+          "price": 34000,
+          "normalPrice": 34000,
+          "available": true,
+          "image": "/images/menus/fore/Caramel Praline Macchiato.jpg"
+        },
+        {
+          "id": "fr-021",
+          "name": "Americano",
+          "category": "Americano Series",
+          "price": 23000,
+          "normalPrice": 23000,
+          "available": true,
+          "image": "/images/menus/fore/Americano.jpg"
+        },
+        {
+          "id": "fr-022",
+          "name": "Manuka Americano",
+          "category": "Americano Series",
+          "price": 29000,
+          "normalPrice": 29000,
+          "available": true,
+          "image": "/images/menus/fore/Manuka Americano.jpg"
+        },
+        {
+          "id": "fr-023",
+          "name": "Triple Peach Americano",
+          "category": "Americano Series",
+          "price": 29000,
+          "normalPrice": 29000,
+          "available": true,
+          "image": "/images/menus/fore/Triple Peach Americano.jpg"
+        },
+        {
+          "id": "fr-024",
+          "name": "Berry Manuka Americano",
+          "category": "Americano Series",
+          "price": 31000,
+          "normalPrice": 31000,
+          "available": true,
+          "image": "/images/menus/fore/Berry Manuka Americano.jpg"
+        },
+        {
+          "id": "fr-025",
+          "name": "Berry Choco Cheese 1L",
+          "category": "FOREveryone 1L",
+          "price": 139000,
+          "normalPrice": 139000,
+          "available": true,
+          "image": "/images/menus/fore/Berry Choco Cheese 1L.jpg"
+        },
+        {
+          "id": "fr-026",
+          "name": "Cheese Macchiato 1L",
+          "category": "FOREveryone 1L",
+          "price": 129000,
+          "normalPrice": 129000,
+          "available": true,
+          "image": "/images/menus/fore/Cheese Macchiato 1L.jpg"
+        },
+        {
+          "id": "fr-027",
+          "name": "Salted Spanish Latte 1L",
+          "category": "FOREveryone 1L",
+          "price": 99000,
+          "normalPrice": 99000,
+          "available": true,
+          "image": "/images/menus/fore/Salted Spanish Latte 1L.jpg"
+        },
+        {
+          "id": "fr-028",
+          "name": "Coco Peach Fusion 1L",
+          "category": "FOREveryone 1L",
+          "price": 89000,
+          "normalPrice": 89000,
+          "available": true,
+          "image": "/images/menus/fore/Coco Peach Fusion 1L.jpg"
+        },
+        {
+          "id": "fr-029",
+          "name": "Kopi Dari Tani 1L",
+          "category": "FOREveryone 1L",
+          "price": 89000,
+          "normalPrice": 89000,
+          "available": true,
+          "image": "/images/menus/fore/Kopi Dari Tani 1L.jpg"
+        },
+        {
+          "id": "fr-030",
+          "name": "Bumi Latte 1L",
+          "category": "FOREveryone 1L",
+          "price": 89000,
+          "normalPrice": 89000,
+          "available": true,
+          "image": "/images/menus/fore/Bumi Latte 1L.jpg"
+        },
+        {
+          "id": "fr-031",
+          "name": "Dark Chocolate 1L",
+          "category": "FOREveryone 1L",
+          "price": 109000,
+          "normalPrice": 109000,
+          "available": true,
+          "image": "/images/menus/fore/Dark Chocolate 1L.jpg"
+        },
+        {
+          "id": "fr-032",
+          "name": "Butterscotch Sea Salt Latte 1L",
+          "category": "FOREveryone 1L",
+          "price": 129000,
+          "normalPrice": 129000,
+          "available": true,
+          "image": "/images/menus/fore/Butterscotch Sea Salt Latte 1L.jpg"
+        },
+        {
+          "id": "fr-033",
+          "name": "Aren Latte 1L",
+          "category": "FOREveryone 1L",
+          "price": 99000,
+          "normalPrice": 99000,
+          "available": true,
+          "image": "/images/menus/fore/Aren Latte 1L.jpg"
+        },
+        {
+          "id": "fr-034",
+          "name": "Caramel Praline Macchiato 1L",
+          "category": "FOREveryone 1L",
+          "price": 109000,
+          "normalPrice": 109000,
+          "available": true,
+          "image": "/images/menus/fore/Caramel Praline Macchiato 1L.jpg"
+        },
+        {
+          "id": "fr-035",
+          "name": "Pandan Latte 1L",
+          "category": "FOREveryone 1L",
+          "price": 99000,
+          "normalPrice": 99000,
+          "available": true,
+          "image": "/images/menus/fore/Pandan Latte 1L.jpg"
+        },
+        {
+          "id": "fr-036",
+          "name": "Café Latte 1L",
+          "category": "FOREveryone 1L",
+          "price": 99000,
+          "normalPrice": 99000,
+          "available": true,
+          "image": "/images/menus/fore/Café Latte 1L.jpg"
+        },
+        {
+          "id": "fr-037",
+          "name": "Nutty Oat Latte 1L",
+          "category": "FOREveryone 1L",
+          "price": 139000,
+          "normalPrice": 139000,
+          "available": true,
+          "image": "/images/menus/fore/Nutty Oat Latte 1L.jpg"
+        },
+        {
+          "id": "fr-038",
+          "name": "Almond Choco 1L",
+          "category": "FOREveryone 1L",
+          "price": 139000,
+          "normalPrice": 139000,
+          "available": true,
+          "image": "/images/menus/fore/Almond Choco 1L.jpg"
+        },
+        {
+          "id": "fr-039",
+          "name": "Matcha Green Tea 1L",
+          "category": "FOREveryone 1L",
+          "price": 109000,
+          "normalPrice": 109000,
+          "available": true,
+          "image": "/images/menus/fore/Matcha Green Tea 1L.jpg"
+        },
+        {
+          "id": "fr-040",
+          "name": "Matcha Butter Salt Cream",
+          "category": "Non Coffee",
+          "price": 31000,
+          "normalPrice": 31000,
+          "available": true,
+          "image": "/images/menus/fore/Matcha Butter Salt Cream.jpg"
+        },
+        {
+          "id": "fr-041",
+          "name": "Dark Chocolate",
+          "category": "Non Coffee",
+          "price": 34000,
+          "normalPrice": 34000,
+          "available": true,
+          "image": "/images/menus/fore/Dark Chocolate.jpg"
+        },
+        {
+          "id": "fr-042",
+          "name": "Almond Choco",
+          "category": "Non Coffee",
+          "price": 39000,
+          "normalPrice": 39000,
+          "available": true,
+          "image": "/images/menus/fore/Almond Choco.jpg"
+        },
+        {
+          "id": "fr-043",
+          "name": "Matcha Green Tea",
+          "category": "Non Coffee",
+          "price": 34000,
+          "normalPrice": 34000,
+          "available": true,
+          "image": "/images/menus/fore/Matcha Green Tea.jpg"
+        },
+        {
+          "id": "fr-044",
+          "name": "Classic Milo",
+          "category": "Non Coffee",
+          "price": 25000,
+          "normalPrice": 25000,
+          "available": true,
+          "image": "/images/menus/fore/Classic Milo.jpg"
+        },
+        {
+          "id": "fr-045",
+          "name": "Biscuit Milky Cheese",
+          "category": "Fore Junior",
+          "price": 29000,
+          "normalPrice": 29000,
+          "available": true,
+          "image": "/images/menus/fore/Biscuit Milky Cheese.jpg"
+        },
+        {
+          "id": "fr-046",
+          "name": "Choco Cookie Shake",
+          "category": "Fore Junior",
+          "price": 29000,
+          "normalPrice": 29000,
+          "available": true,
+          "image": "/images/menus/fore/Choco Cookie Shake.jpg"
+        },
+        {
+          "id": "fr-047",
+          "name": "Butterscotch Milk Crumble",
+          "category": "Fore Junior",
+          "price": 29000,
+          "normalPrice": 29000,
+          "available": true,
+          "image": "/images/menus/fore/Butterscotch Milk Crumble.jpg"
+        },
+        {
+          "id": "fr-048",
+          "name": "Vanilla O' Crumbs",
+          "category": "Fore Junior",
+          "price": 29000,
+          "normalPrice": 29000,
+          "available": true,
+          "image": "/images/menus/fore/Vanilla O' Crumbs.jpg"
+        },
+        {
+          "id": "fr-049",
+          "name": "Choco Caramel Cloud",
+          "category": "Fore Junior",
+          "price": 29000,
+          "normalPrice": 29000,
+          "available": true,
+          "image": "/images/menus/fore/Choco Caramel Cloud.jpg"
+        },
+        {
+          "id": "fr-050",
+          "name": "Caramel Praline Coffee Ice Blended",
+          "category": "Ice Blended",
+          "price": 34000,
+          "normalPrice": 34000,
+          "available": true,
+          "image": "/images/menus/fore/Caramel Praline Coffee Ice Blended.jpg"
+        },
+        {
+          "id": "fr-051",
+          "name": "Matcha Ice Blended",
+          "category": "Ice Blended",
+          "price": 34000,
+          "normalPrice": 34000,
+          "available": true,
+          "image": "/images/menus/fore/Matcha Ice Blended.jpg"
+        },
+        {
+          "id": "fr-052",
+          "name": "Strawberry Ice Blended",
+          "category": "Ice Blended",
+          "price": 34000,
+          "normalPrice": 34000,
+          "available": true,
+          "image": "/images/menus/fore/Strawberry Ice Blended.jpg"
+        },
+        {
+          "id": "fr-053",
+          "name": "Chocolate Ice Blended",
+          "category": "Ice Blended",
+          "price": 37000,
+          "normalPrice": 37000,
+          "available": true,
+          "image": "/images/menus/fore/Chocolate Ice Blended.jpg"
+        },
+        {
+          "id": "fr-054",
+          "name": "Hibiscus Lychee Peach Yakult",
+          "category": "Refresher",
+          "price": 29000,
+          "normalPrice": 29000,
+          "available": true,
+          "image": "/images/menus/fore/Hibiscus Lychee Peach Yakult.jpg"
+        },
+        {
+          "id": "fr-055",
+          "name": "Sunny Citrus Jasmine",
+          "category": "Refresher",
+          "price": 31000,
+          "normalPrice": 31000,
+          "available": true,
+          "image": "/images/menus/fore/Sunny Citrus Jasmine.jpg"
+        },
+        {
+          "id": "fr-056",
+          "name": "Coco Peach Fusion",
+          "category": "Refresher",
+          "price": 29000,
+          "normalPrice": 29000,
+          "available": true,
+          "image": "/images/menus/fore/Coco Peach Fusion.jpg"
+        },
+        {
+          "id": "fr-057",
+          "name": "English Breakfast",
+          "category": "Tea",
+          "price": 29000,
+          "normalPrice": 29000,
+          "available": true,
+          "image": "/images/menus/fore/English Breakfast.jpg"
+        },
+        {
+          "id": "fr-058",
+          "name": "Green Tea Jasmine",
+          "category": "Tea",
+          "price": 29000,
+          "normalPrice": 29000,
+          "available": true,
+          "image": "/images/menus/fore/Green Tea Jasmine.jpg"
+        },
+        {
+          "id": "fr-059",
+          "name": "Pure Chamomile",
+          "category": "Tea",
+          "price": 29000,
+          "normalPrice": 29000,
+          "available": true,
+          "image": "/images/menus/fore/Pure Chamomile.jpg"
+        },
+        {
+          "id": "fr-060",
+          "name": "Green Tea Mint",
+          "category": "Tea",
+          "price": 29000,
+          "normalPrice": 29000,
+          "available": true,
+          "image": "/images/menus/fore/Green Tea Jasmine.jpg"
+        },
+        {
+          "id": "fr-061",
+          "name": "Tumbler Silicone Boot - Charcoal",
+          "category": "Merchandise Accessories",
+          "price": 59000,
+          "normalPrice": 59000,
+          "available": true,
+          "image": "/images/menus/fore/Tumbler Silicone Boot - Charcoal.jpg"
+        },
+        {
+          "id": "fr-062",
+          "name": "Tumbler Silicone Boot - Teracotta",
+          "category": "Merchandise Accessories",
+          "price": 59000,
+          "normalPrice": 59000,
+          "available": true,
+          "image": "/images/menus/fore/Tumbler Silicone Boot - Teracotta.jpg"
+        },
+        {
+          "id": "fr-063",
+          "name": "Tumbler Silicone Boot - Frosty Blue",
+          "category": "Merchandise Accessories",
+          "price": 59000,
+          "normalPrice": 59000,
+          "available": true,
+          "image": "/images/menus/fore/Tumbler Silicone Boot - Frosty Blue.jpg"
+        },
+        {
+          "id": "fr-064",
+          "name": "Tumbler Silicone Boot - Pecan",
+          "category": "Merchandise Accessories",
+          "price": 59000,
+          "normalPrice": 59000,
+          "available": true,
+          "image": "/images/menus/fore/Tumbler Silicone Boot - Pecan.jpg"
+        },
+        {
+          "id": "fr-065",
+          "name": "Tumbler Silicone Boot - Dusty Rose",
+          "category": "Merchandise Accessories",
+          "price": 59000,
+          "normalPrice": 59000,
+          "available": true,
+          "image": "/images/menus/fore/Tumbler Silicone Boot - Dusty Rose.jpg"
+        },
+        {
+          "id": "fr-066",
+          "name": "Tumbler Silicone Boot - Light Teal",
+          "category": "Merchandise Accessories",
+          "price": 59000,
+          "normalPrice": 59000,
+          "available": true,
+          "image": "/images/menus/fore/Tumbler Silicone Boot - Light Teal.jpg"
+        },
+        {
+          "id": "fr-067",
+          "name": "Tumbler Strap - Teracotta",
+          "category": "Merchandise Accessories",
+          "price": 29000,
+          "normalPrice": 29000,
+          "available": true,
+          "image": "/images/menus/fore/Tumbler Strap - Teracotta.jpg"
+        },
+        {
+          "id": "fr-068",
+          "name": "Tumbler Strap - Dusty Rose",
+          "category": "Merchandise Accessories",
+          "price": 29000,
+          "normalPrice": 29000,
+          "available": true,
+          "image": "/images/menus/fore/Tumbler Strap - Dusty Rose.jpg"
+        },
+        {
+          "id": "fr-069",
+          "name": "Tumbler Strap - Pebble",
+          "category": "Merchandise Accessories",
+          "price": 29000,
+          "normalPrice": 29000,
+          "available": true,
+          "image": "/images/menus/fore/Tumbler Strap - Pebble.jpg"
+        },
+        {
+          "id": "fr-070",
+          "name": "Mineral Water",
+          "category": "Others",
+          "price": 12000,
+          "normalPrice": 12000,
+          "available": true,
+          "image": "/images/menus/fore/Mineral Water.jpg"
+        },
+        {
+          "id": "fr-071",
+          "name": "Tumbler Silicone Boot - Butter",
+          "category": "Merchandise Accessories",
+          "price": 59000,
+          "normalPrice": 59000,
+          "available": true,
+          "image": "/images/menus/fore/Tumbler Silicone Boot - Butter.jpg"
+        },
+        {
+          "id": "fr-072",
+          "name": "Tumbler Silicone Boot - Dark Matcha",
+          "category": "Merchandise Accessories",
+          "price": 59000,
+          "normalPrice": 59000,
+          "available": true,
+          "image": "/images/menus/fore/Tumbler Silicone Boot - Dark Matcha.jpg"
+        },
+        {
+          "id": "fr-073",
+          "name": "Tumbler Silicone Boot - Pebble",
+          "category": "Merchandise Accessories",
+          "price": 59000,
+          "normalPrice": 59000,
+          "available": true,
+          "image": "/images/menus/fore/Tumbler Silicone Boot - Pebble.jpg"
+        },
+        {
+          "id": "fr-074",
+          "name": "Tumbler Strap - Charcoal",
+          "category": "Merchandise Accessories",
+          "price": 29000,
+          "normalPrice": 29000,
+          "available": true,
+          "image": "/images/menus/fore/Tumbler Strap - Charcoal.jpg"
+        },
+        {
+          "id": "fr-075",
+          "name": "Tumbler Strap - Butter",
+          "category": "Merchandise Accessories",
+          "price": 29000,
+          "normalPrice": 29000,
+          "available": true,
+          "image": "/images/menus/fore/Tumbler Strap - Butter.jpg"
+        },
+        {
+          "id": "fr-076",
+          "name": "Tumbler Strap - Frosty Blue",
+          "category": "Merchandise Accessories",
+          "price": 29000,
+          "normalPrice": 29000,
+          "available": true,
+          "image": "/images/menus/fore/Tumbler Strap - Frosty Blue.jpg"
+        },
+        {
+          "id": "fr-077",
+          "name": "Tumbler Strap - Pecan",
+          "category": "Merchandise Accessories",
+          "price": 29000,
+          "normalPrice": 29000,
+          "available": true,
+          "image": "/images/menus/fore/Tumbler Strap - Pecan.jpg"
+        },
+        {
+          "id": "fr-078",
+          "name": "Tumbler Strap - Dark Matcha",
+          "category": "Merchandise Accessories",
+          "price": 29000,
+          "normalPrice": 29000,
+          "available": true,
+          "image": "/images/menus/fore/Tumbler Strap - Dark Matcha.jpg"
+        },
+        {
+          "id": "fr-079",
+          "name": "Tumbler Strap - Light Teal",
+          "category": "Merchandise Accessories",
+          "price": 29000,
+          "normalPrice": 29000,
+          "available": true,
+          "image": "/images/menus/fore/Tumbler Strap - Light Teal.jpg"
+        },
+        {
+          "id": "fr-080",
+          "name": "Salt Bread",
+          "category": "Fore Deli",
+          "price": 19000,
+          "normalPrice": 19000,
+          "available": true,
+          "image": "/images/menus/fore/Salt Bread.jpg"
+        },
+        {
+          "id": "fr-081",
+          "name": "Beef & Omelette Toast",
+          "category": "Fore Deli",
+          "price": 36000,
+          "normalPrice": 36000,
+          "available": true,
+          "image": "/images/menus/fore/Beef & Omelette Toast.jpg"
+        },
+        {
+          "id": "fr-082",
+          "name": "Mushroom Truffle Sandwich",
+          "category": "Fore Deli",
+          "price": 42000,
+          "normalPrice": 42000,
+          "available": true,
+          "image": "/images/menus/fore/Mushroom Truffle Sandwich.jpg"
+        },
+        {
+          "id": "fr-083",
+          "name": "Roll Cake Cheese Pandan",
+          "category": "Fore Deli",
+          "price": 27000,
+          "normalPrice": 27000,
+          "available": true,
+          "image": "/images/menus/fore/Roll Cake Cheese Pandan.jpg"
+        },
+        {
+          "id": "fr-084",
+          "name": "Roll Cake Peanut Butter & Jam",
+          "category": "Fore Deli",
+          "price": 27000,
+          "normalPrice": 27000,
+          "available": true,
+          "image": "/images/menus/fore/Roll Cake Peanut Butter & Jam.jpg"
+        },
+        {
+          "id": "fr-085",
+          "name": "Roll Cake Mocha",
+          "category": "Fore Deli",
+          "price": 27000,
+          "normalPrice": 27000,
+          "available": true,
+          "image": "/images/menus/fore/Roll Cake Mocha.jpg"
+        },
+        {
+          "id": "fr-086",
+          "name": "Beef Mentai Sandwich",
+          "category": "Fore Deli",
+          "price": 39000,
+          "normalPrice": 39000,
+          "available": true,
+          "image": "/images/menus/fore/Beef Mentai Sandwich.png"
+        },
+        {
+          "id": "fr-087",
+          "name": "Cheesy Tuna Sandwich",
+          "category": "Fore Deli",
+          "price": 39000,
+          "normalPrice": 39000,
+          "available": true,
+          "image": "/images/menus/fore/Cheesy Tuna Sandwich.png"
+        },
+        {
+          "id": "fr-088",
+          "name": "Chicken Teriyaki Sandwich",
+          "category": "Fore Deli",
+          "price": 39000,
+          "normalPrice": 39000,
+          "available": true,
+          "image": "/images/menus/fore/Chicken Teriyaki Sandwich.png"
+        },
+        {
+          "id": "fr-089",
+          "name": "Smoked Beef & Cheese Sandwich",
+          "category": "Fore Deli",
+          "price": 39000,
+          "normalPrice": 39000,
+          "available": true,
+          "image": "/images/menus/fore/Smoked Beef & Cheese Sandwich.png"
+        },
+        {
+          "id": "fr-090",
+          "name": "Blueberry Cheese Muffin",
+          "category": "Fore Deli",
+          "price": 36000,
+          "normalPrice": 36000,
+          "available": true,
+          "image": "/images/menus/fore/Blueberry Cheese Muffin.png"
+        },
+        {
+          "id": "fr-091",
+          "name": "Choco Melt Muffin",
+          "category": "Fore Deli",
+          "price": 36000,
+          "normalPrice": 36000,
+          "available": true,
+          "image": "/images/menus/fore/Choco Melt Muffin.png"
+        },
+        {
+          "id": "fr-092",
+          "name": "Triple Cheese Danish",
+          "category": "Fore Deli",
+          "price": 36000,
+          "normalPrice": 36000,
+          "available": true,
+          "image": "/images/menus/fore/Triple Cheese Danish.jpg"
+        },
+        {
+          "id": "fr-093",
+          "name": "Almond Croissant",
+          "category": "Fore Deli",
+          "price": 36000,
+          "normalPrice": 36000,
+          "available": true,
+          "image": "/images/menus/fore/Almond Croissant.jpg"
+        },
+        {
+          "id": "fr-094",
+          "name": "Banana Chocolate Cake",
+          "category": "Fore Deli",
+          "price": 27000,
+          "normalPrice": 27000,
+          "available": true,
+          "image": "/images/menus/fore/Banana Chocolate Cake.jpg"
+        },
+        {
+          "id": "fr-095",
+          "name": "Butter Croissant",
+          "category": "Fore Deli",
+          "price": 24000,
+          "normalPrice": 24000,
+          "available": true,
+          "image": "/images/menus/fore/Butter Croissant.jpg"
+        },
+        {
+          "id": "fr-096",
+          "name": "Pain au Chocolat",
+          "category": "Fore Deli",
+          "price": 29000,
+          "normalPrice": 29000,
+          "available": true,
+          "image": "/images/menus/fore/Pain au Chocolat.jpg"
+        },
+        {
+          "id": "fr-097",
+          "name": "Kouign-Amann",
+          "category": "Fore Deli",
+          "price": 29000,
+          "normalPrice": 29000,
+          "available": true,
+          "image": "/images/menus/fore/Kouign-Amann.jpg"
+        },
+        {
+          "id": "fr-098",
+          "name": "Greeting Card",
+          "category": "Others",
+          "price": 8000,
+          "normalPrice": 8000,
+          "available": true,
+          "image": "/images/menus/fore/Greeting Card.jpg"
+        }
+      ]
+    }
+  ]
+}
