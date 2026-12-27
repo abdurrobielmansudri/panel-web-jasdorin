@@ -23,12 +23,26 @@ function splitCsvLine(line) {
     return result;
   }
   
+  function normalizeCsvUrl(rawUrl) {
+    const cleaned = String(rawUrl || "").trim();
+    if (!cleaned) return null;
+  
+    try {
+      const parsed = new URL(cleaned);
+      if (parsed.protocol !== "https:" && parsed.protocol !== "http:") {
+        return null;
+      }
+      return parsed.toString();
+    } catch {
+      return null;
+    }
+  }
+  
   export async function fetchCatalogFromSheet(baseCatalog) {
-    const url = import.meta.env.VITE_CATALOG_CSV_URL;
+    const url = normalizeCsvUrl(import.meta.env.VITE_CATALOG_CSV_URL);
     if (!url) return baseCatalog;
   
-    const separator = url.includes("?") ? "&" : "?";
-    const res = await fetch(`${url}${separator}_t=${Date.now()}`, {
+    const res = await fetch(url, {
       cache: "no-store",
     });
     if (!res.ok) throw new Error(`CSV fetch failed: ${res.status}`);
@@ -39,6 +53,9 @@ function splitCsvLine(line) {
   
     const headers = splitCsvLine(lines[0]).map((h) => h.trim());
     const idx = (name) => headers.indexOf(name);
+    if (idx("providerId") === -1 || idx("menuId") === -1) {
+      return baseCatalog;
+    }
   
     const overrides = new Map();
     for (let i = 1; i < lines.length; i += 1) {
@@ -58,8 +75,10 @@ function splitCsvLine(line) {
         name: rawName || undefined,
         category: rawCategory || undefined,
         price: Number.isFinite(rawPrice) && rawPrice > 0 ? rawPrice : undefined,
-        normalPrice: Number.isFinite(rawNormal) && rawNormal > 0 ? rawNormal : undefined,
-        available: rawAvail === "" ? undefined : rawAvail === "true" || rawAvail === "1",
+        normalPrice:
+          Number.isFinite(rawNormal) && rawNormal > 0 ? rawNormal : undefined,
+        available:
+          rawAvail === "" ? undefined : rawAvail === "true" || rawAvail === "1",
         image: rawImage || undefined,
       });
     }
@@ -76,8 +95,12 @@ function splitCsvLine(line) {
             ...(patch.name !== undefined ? { name: patch.name } : {}),
             ...(patch.category !== undefined ? { category: patch.category } : {}),
             ...(patch.price !== undefined ? { price: patch.price } : {}),
-            ...(patch.normalPrice !== undefined ? { normalPrice: patch.normalPrice } : {}),
-            ...(patch.available !== undefined ? { available: patch.available } : {}),
+            ...(patch.normalPrice !== undefined
+              ? { normalPrice: patch.normalPrice }
+              : {}),
+            ...(patch.available !== undefined
+              ? { available: patch.available }
+              : {}),
             ...(patch.image ? { image: patch.image } : {}),
           };
         }),
