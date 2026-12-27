@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useState } from "react";
 import catalogJson from "../data/catalog.json";
+import { fetchCatalogFromSheet } from "../data/sheetCatalog";
 import AdminPanel from "./AdminPanel";
 import logoJasdorin from "../assets/brand/logo-jasdorin.png";
 import logoJasdorinWhite from "../assets/brand/logo-jasdorin-white.png";
@@ -78,6 +79,27 @@ export default function OrderPanel() {
     };
     window.addEventListener("hashchange", onHashChange);
     return () => window.removeEventListener("hashchange", onHashChange);
+  }, []);
+
+  useEffect(() => {
+    let active = true;
+    const baseCatalog = {
+      ...catalogJson,
+      providers: loadProvidersFromStorage(),
+    };
+
+    fetchCatalogFromSheet(baseCatalog)
+      .then((merged) => {
+        if (!active || !Array.isArray(merged?.providers)) return;
+        setProviders(merged.providers);
+      })
+      .catch((err) => {
+        console.warn("Fallback ke katalog lokal/storage:", err);
+      });
+
+    return () => {
+      active = false;
+    };
   }, []);
 
   const categories = useMemo(() => {
