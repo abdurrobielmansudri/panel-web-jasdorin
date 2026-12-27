@@ -30,8 +30,8 @@ body {
 .op-top-bar {
   display: flex;
   justify-content: space-between;
-  align-items: flex-start;
-  gap: 12px;
+  align-items: center;
+  gap: 16px;
   flex-wrap: wrap;
 }
 
@@ -429,7 +429,7 @@ body {
   font-size: 14px;
 }
 
-/* ---------- QRIS Box ---------- */
+/* ---------- Ringkasan Pembayaran (QRIS dikirim via WA) ---------- */
 .op-qris-box {
   background: #141418;
   border: 1px solid rgba(61, 220, 107, 0.35);
@@ -445,29 +445,15 @@ body {
   margin: 6px 0;
 }
 
-.op-qris-img {
-  width: 220px;
-  max-width: 100%;
-  height: auto;
-  display: block;
-  margin: 12px auto;
+.op-wa-qris-note {
+  margin: 12px 0;
+  padding: 12px 14px;
   border-radius: 14px;
-  background: #ffffff;
-  padding: 6px;
-}
-
-.op-qris-placeholder {
-  width: 170px;
-  height: 170px;
-  margin: 12px auto;
-  border-radius: 14px;
-  border: 1px dashed rgba(255, 255, 255, 0.3);
-  display: grid;
-  place-items: center;
-  text-align: center;
-  padding: 10px;
-  font-size: 12px;
-  color: #b5b5c0;
+  background: rgba(37, 211, 102, 0.1);
+  border: 1px dashed rgba(37, 211, 102, 0.45);
+  font-size: 13px;
+  line-height: 1.5;
+  color: #e5e7eb;
 }
 
 /* ---------- Admin Panel ---------- */
@@ -587,6 +573,12 @@ body {
   border-color: rgba(17, 17, 20, 0.14);
 }
 
+.op-root[data-theme="light"] .op-wa-qris-note {
+  background: rgba(22, 163, 74, 0.09);
+  border-color: rgba(22, 163, 74, 0.35);
+  color: #14532d;
+}
+
 .op-root[data-theme="light"] .op-dialog {
   background: #ffffff;
   color: #141418;
@@ -617,7 +609,8 @@ body {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .op-brand-hero-card {
+  .op-brand-hero-card,
+  .op-brand-logo {
     transition: none;
   }
 }
@@ -842,9 +835,9 @@ body {
 
 .op-brand-logo {
   display: block;
-  height: 36px;
+  height: 54px;
   width: auto;
-  max-width: 220px;
+  max-width: min(320px, 68vw);
   object-fit: contain;
   transition: transform 0.2s ease, opacity 0.2s ease;
 }
@@ -855,7 +848,360 @@ body {
 
 @media (max-width: 640px) {
   .op-brand-logo {
-    height: 30px;
-    max-width: 170px;
+    height: 42px;
+    max-width: 210px;
   }
 }
+
+/* ---------- Logo Header (taruh paling bawah agar tidak ketimpa) ---------- */
+.op-brand-logo {
+  display: block;
+  height: 78px !important;
+  width: auto !important;
+  max-width: min(440px, 78vw) !important;
+  object-fit: contain;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.op-brand-logo:hover {
+  transform: scale(1.02);
+}
+
+/* ---------- Kartu & Gambar Produk (Anti Kepotong di HP & Desktop) ---------- */
+.op-catalog-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+  gap: 16px;
+  margin-top: 18px;
+}
+
+.op-product-card {
+  position: relative;
+  background: #ffffff;
+  color: #111827;
+  border: 1px solid #e5e7eb;
+  border-radius: 16px;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 270px;
+  transition: transform 0.16s ease, box-shadow 0.16s ease;
+}
+
+.op-product-thumb {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  height: auto;
+  display: grid;
+  place-items: center;
+  margin-bottom: 10px;
+  border-radius: 12px;
+  background: #f8fafc;
+  overflow: hidden;
+  padding: 6px;
+  box-sizing: border-box;
+}
+
+.op-product-img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+  display: block;
+}
+
+.op-root[data-theme="dark"] .op-product-thumb {
+  background: #1d1d24;
+}
+
+@media (max-width: 640px) {
+  .op-shell-wide {
+    padding-inline: 2px;
+  }
+
+  .op-top-bar {
+    gap: 12px;
+  }
+
+  .op-brand-logo {
+    height: 60px !important;
+    max-width: min(290px, 76vw) !important;
+  }
+
+  .op-catalog-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .op-product-card {
+    padding: 10px;
+    min-height: 235px;
+    border-radius: 14px;
+  }
+
+  .op-product-thumb {
+    aspect-ratio: 1 / 1;
+    padding: 4px;
+  }
+
+  .op-product-name {
+    font-size: 13px;
+  }
+
+  .op-product-meta {
+    padding-right: 36px;
+  }
+
+  .op-fab-add {
+    width: 30px;
+    height: 30px;
+    right: 8px;
+    bottom: 8px;
+    font-size: 18px;
+  }
+}
+
+/* ==========================================================================
+   OTW JASDORIN — Editorial Polish (Paste di paling bawah src/index.css)
+   ========================================================================== */
+   :root {
+    --jasdorin-rose: #9e3b56;
+    --jasdorin-rose-soft: rgba(158, 59, 86, 0.12);
+  }
+  
+  .op-root {
+    position: relative;
+  }
+  
+  /* Header glass + aksen tipis */
+  .op-header {
+    position: relative;
+    padding: 18px 22px;
+    border-radius: 24px;
+    background: rgba(255, 255, 255, 0.88);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(158, 59, 86, 0.16);
+    box-shadow: 0 14px 34px rgba(15, 23, 42, 0.06);
+    margin-bottom: 22px;
+  }
+  
+  .op-root[data-theme="dark"] .op-header {
+    background: rgba(20, 20, 26, 0.88);
+    border-color: rgba(255, 255, 255, 0.11);
+    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.48);
+  }
+  
+  .op-brand-logo {
+    display: block;
+    height: 68px !important;
+    width: auto !important;
+    max-width: min(390px, 74vw) !important;
+    object-fit: contain;
+    transition: transform 0.22s ease, filter 0.22s ease;
+  }
+  
+  .op-brand-logo:hover {
+    transform: scale(1.02);
+  }
+  
+  /* Tombol header lebih berwibawa */
+  .op-btn-theme {
+    transition: background-color 0.18s ease, transform 0.18s ease;
+  }
+  
+  .op-btn-theme:hover {
+    background: var(--jasdorin-rose-soft);
+    transform: translateY(-1px);
+  }
+  
+  .op-btn-wa {
+    box-shadow: 0 8px 20px rgba(37, 211, 102, 0.26);
+    transition: transform 0.18s ease, box-shadow 0.18s ease;
+  }
+  
+  .op-btn-wa:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 12px 24px rgba(37, 211, 102, 0.34);
+  }
+  
+  /* Kartu 3 Brand di halaman awal */
+  .op-brand-hero-card {
+    border-radius: 24px;
+    border: 1px solid rgba(255, 255, 255, 0.22);
+    transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.24s ease;
+  }
+  
+  .op-brand-hero-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 22px 42px rgba(15, 23, 42, 0.2);
+  }
+  
+  .op-brand-hero-img-wrap {
+    position: relative;
+    height: 188px;
+  }
+  
+  .op-brand-hero-img-wrap::after {
+    content: "";
+    position: absolute;
+    inset: auto 0 0 0;
+    height: 44%;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.42), transparent);
+    pointer-events: none;
+  }
+  
+  /* Category tabs ala segmented pill */
+  .op-category-tabs {
+    gap: 8px;
+    border-bottom: 0;
+    padding: 6px;
+    border-radius: 16px;
+    background: rgba(128, 128, 140, 0.11);
+  }
+  
+  .op-cat-tab {
+    border-bottom: 0;
+    border-radius: 12px;
+    padding: 8px 14px;
+    transition: background-color 0.18s ease, color 0.18s ease;
+  }
+  
+  .op-cat-tab.is-active {
+    background: var(--jasdorin-rose);
+    color: #ffffff;
+    box-shadow: 0 6px 16px rgba(158, 59, 86, 0.28);
+  }
+  
+  .op-root[data-theme="dark"] .op-cat-tab.is-active {
+    background: #f4f4f6;
+    color: #141418;
+    box-shadow: none;
+  }
+  
+  /* Kartu produk lebih berdimensi & anti-potong */
+  .op-product-card {
+    border-radius: 20px;
+    border: 1px solid rgba(17, 24, 39, 0.08);
+    box-shadow: 0 6px 18px rgba(15, 23, 42, 0.04);
+    transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+  }
+  
+  .op-product-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 18px 34px rgba(15, 23, 42, 0.11);
+    border-color: rgba(158, 59, 86, 0.35);
+  }
+  
+  .op-product-thumb {
+    aspect-ratio: 4 / 3;
+    height: auto;
+    padding: 8px;
+    box-sizing: border-box;
+    border-radius: 16px;
+    background: radial-gradient(circle at 50% 25%, #ffffff 0%, #eef2f6 100%);
+  }
+  
+  .op-root[data-theme="dark"] .op-product-thumb {
+    background: radial-gradient(circle at 50% 25%, #262630 0%, #16161c 100%);
+  }
+  
+  .op-fab-add {
+    width: 38px;
+    height: 38px;
+    box-shadow: 0 8px 18px rgba(22, 163, 74, 0.32);
+    transition: transform 0.16s ease, background-color 0.16s ease;
+  }
+  
+  .op-fab-add:hover:not(:disabled) {
+    transform: scale(1.08);
+    background: #15803d;
+  }
+  
+  /* Rekap WA & Footer */
+  .op-qris-box {
+    box-shadow: 0 14px 30px rgba(0, 0, 0, 0.14);
+  }
+  
+  .op-footer-admin-link {
+    padding: 16px 20px;
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.72);
+    border: 1px solid rgba(17, 24, 39, 0.08);
+  }
+  
+  .op-root[data-theme="dark"] .op-footer-admin-link {
+    background: rgba(20, 20, 26, 0.76);
+    border-color: rgba(255, 255, 255, 0.1);
+  }
+  
+  /* Focus ring konsisten */
+  .op-root :is(button, a, input, select):focus-visible {
+    outline: 2px solid var(--jasdorin-rose);
+    outline-offset: 2px;
+  }
+  
+  /* Mobile polish */
+  @media (max-width: 640px) {
+    .op-header {
+      padding: 14px 16px;
+      border-radius: 20px;
+    }
+  
+    .op-brand-logo {
+      height: 54px !important;
+      max-width: min(275px, 74vw) !important;
+    }
+  
+    .op-catalog-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+    }
+  
+    .op-product-card {
+      padding: 10px;
+      min-height: 235px;
+      border-radius: 16px;
+    }
+  
+    .op-product-thumb {
+      aspect-ratio: 1 / 1;
+      padding: 6px;
+    }
+  }
+
+  .op-footer-brand {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+  }
+  
+  .op-footer-brand .op-muted {
+    margin: 0;
+    font-size: 12px;
+  }
+  
+  .op-footer-meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+  }
+  
+  .op-footer-pill {
+    padding: 5px 10px;
+    border-radius: 999px;
+    font-size: 11px;
+    font-weight: 700;
+    background: rgba(158, 59, 86, 0.1);
+    color: var(--jasdorin-rose);
+    border: 1px solid rgba(158, 59, 86, 0.22);
+  }
+  
+  .op-root[data-theme="dark"] .op-footer-pill {
+    background: rgba(255, 255, 255, 0.08);
+    color: #f4f4f6;
+    border-color: rgba(255, 255, 255, 0.14);
+  }

@@ -62,7 +62,6 @@ export default function OrderPanel() {
   const [whatsapp, setWhatsapp] = useState("");
   const [orderType, setOrderType] = useState("Pick-up");
   const [invoice, setInvoice] = useState(null);
-  const [qrisImgError, setQrisImgError] = useState(false);
   const [submitting, setSubmitting] = useState(false);
 
   useEffect(() => {
@@ -188,7 +187,7 @@ export default function OrderPanel() {
         subtotal,
         uniqueCode,
         finalAmount: subtotal + uniqueCode,
-        status: "Menunggu Bayar",
+        status: "Menunggu QRIS via WA",
         createdAt: new Date().toISOString(),
       };
 
@@ -206,7 +205,6 @@ export default function OrderPanel() {
       }
 
       setInvoice(createdOrder);
-      setQrisImgError(false);
       setCart([]);
       setIsCartOpen(false);
     } finally {
@@ -231,7 +229,7 @@ export default function OrderPanel() {
       .join("\n");
 
     return [
-      `Halo Admin Jasdorin, saya sudah order & bayar QRIS:`,
+      `Halo Admin Jasdorin, saya mau pesan & minta barcode QRIS:`,
       `Order ID: #${inv.orderId}`,
       `Brand & Outlet: ${inv.providerName} - ${inv.outletName}`,
       `Tipe: ${inv.orderType}`,
@@ -241,7 +239,7 @@ export default function OrderPanel() {
       `Total Bayar (incl. kode unik +${inv.uniqueCode}): ${formatRupiah(
         inv.finalAmount
       )}`,
-      `Bukti Bayar: foto akan saya lampirkan di chat ini.`,
+      `Mohon kirimkan QRIS-nya di chat ini, setelah bayar bukti akan saya lampirkan.`,
     ]
       .filter(Boolean)
       .join("\n");
@@ -257,16 +255,10 @@ export default function OrderPanel() {
                 src={theme === "dark" ? logoJasdorinWhite : logoJasdorin}
                 alt="OTW Jasdorin by vin"
                 className="op-brand-logo"
-                style={{
-                  height: "36px",
-                  width: "auto",
-                  objectFit: "contain",
-                  display: "block",
-                }}
               />
-              <p className="op-muted" style={{ marginBottom: 8 }}>
+              <p className="op-muted" style={{ marginTop: 8, marginBottom: 8 }}>
                 {currentProvider
-                  ? `Pilih outlet & menu ${currentProvider.name}, lalu bayar ke QRIS`
+                  ? `Pilih outlet & menu ${currentProvider.name}, lalu minta QRIS lewat WA`
                   : "Pilih brand minuman di bawah untuk mulai memesan"}
               </p>
             </div>
@@ -294,7 +286,7 @@ export default function OrderPanel() {
         {invoice && (
           <section className="op-qris-box">
             <div className="op-row" style={{ borderTop: 0, paddingTop: 0 }}>
-              <strong>Pembayaran QRIS • #{invoice.orderId}</strong>
+              <strong>Rekap Pesanan • #{invoice.orderId}</strong>
               <button
                 type="button"
                 className="op-chip"
@@ -313,21 +305,14 @@ export default function OrderPanel() {
               {formatRupiah(invoice.finalAmount)}
             </div>
             <p className="op-muted" style={{ marginBottom: 8 }}>
-              Transfer pas sesuai nominal (termasuk kode unik +{invoice.uniqueCode}).
+              Nominal sudah termasuk kode unik +{invoice.uniqueCode}.
             </p>
 
-            {!qrisImgError ? (
-                <img
-                src="/images/payments/qris-toko.png"
-                alt="QRIS Pembayaran Jasdorin"
-                className="op-qris-img"
-                onError={() => setQrisImgError(true)}
-              />
-            ) : (
-              <div className="op-qris-placeholder">
-                Simpan barcode QRIS kamu di <code>public/images/payments/qris-toko.png</code>
-              </div>
-            )}
+            <div className="op-wa-qris-note">
+              Barcode QRIS <strong>tidak ditampilkan di website</strong>. Klik
+              tombol di bawah untuk mengirim rekap ke WhatsApp—admin akan
+              mengirimkan QRIS langsung di chat.
+            </div>
 
             <a
               href={buildWaUrl(buildOrderWaSummary(invoice))}
@@ -340,7 +325,7 @@ export default function OrderPanel() {
                 textDecoration: "none",
               }}
             >
-              Kirim Rekap & Lampirkan Bukti di WA
+              Kirim Rekap & Minta QRIS di WA
             </a>
 
             <a
@@ -534,7 +519,16 @@ export default function OrderPanel() {
         )}
 
         <footer className="op-footer-admin-link">
-          <span className="op-muted">Jasdorin Order Catalog</span>
+          <div className="op-footer-brand">
+            <strong>OTW Jasdorin</strong>
+            <span className="op-muted">QRIS dikirim admin di chat WA</span>
+          </div>
+
+          <div className="op-footer-meta">
+            <span className="op-footer-pill">{providers.length} Brand Tersedia</span>
+            <span className="op-footer-pill">Kode Unik Otomatis</span>
+          </div>
+
           <button
             type="button"
             className="op-chip"
@@ -647,7 +641,7 @@ export default function OrderPanel() {
               disabled={submitting}
               className="op-submit"
             >
-              {submitting ? "Memproses..." : "Buat Pesanan & Bayar QRIS"}
+              {submitting ? "Memproses..." : "Buat Pesanan & Minta QRIS di WA"}
             </button>
 
             <a
